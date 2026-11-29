@@ -35,48 +35,49 @@
     "2e14fb06dd3ab6713e2158cf347f46e91cf2acc1567b6962fd3082874da36c55",
     "7627319ca3f7889fb7ffe4b86bef3738d768948de3225952edc7c48b0d70f5a0",
     "5726ae5beb949626bf07228f5348b4e31cdd6f98b5e3df775dba4668ec31a290",
-    "61f1e7a32356888febf275fb46eca22fbcb4991fa825b98ed1391d1aa89ed9ac"
+    "61f1e7a32356888febf275fb46eca22fbcb4991fa825b98ed1391d1aa89ed9ac",
+    "33ea3beeae349b6e6fbdadebdc2b6b253631a2042211649e8c16e126b8a3a86c",
+    "bd9fe3f813e8b0b4c2cc8b4011c5fba06f2dd4d844d579471c4f8caee114d4aa"
   ],
   "daily": {
-    "2026-11-27": {
-      "news": 1
+    "2026-11-29": {
+      "news": 2
     }
   },
-  "lastRun": "2026-11-27T13:33:14.000Z",
+  "lastRun": "2026-11-29T12:59:37.635Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "GTA VI تدفع السلسلة نحو تريليون مشاهدة على يوتيوب",
+      "title": "عروض سايبر موندي: خصومات على GTA VI والإكسسوارات",
+      "action": "add",
+      "status": "accepted"
+    },
+    {
+      "category": "news",
+      "title": "روكستار تعيد كتابة محاكاة المركبات بالكامل في GTA VI",
+      "action": "add",
+      "status": "held",
+      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7078, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+    },
+    {
+      "category": "news",
+      "title": "ميك جونز: تنويع طرق حمل الأغراض في GTA VI كان تحدياً ضخماً",
       "action": "add",
       "status": "held",
       "reason": "Exact supporting evidence required"
     },
     {
       "category": "news",
-      "title": "روبن نيلسون: منشار كهربائي كان سيبدو مبالغاً فيه في GTA VI",
+      "title": "تحدي سباقات الدرونات يعقّد طريق الكأس البلاتينية في GTA VI",
       "action": "add",
       "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7097, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+      "reason": "Relevant media not fully verified"
     },
     {
       "category": "news",
-      "title": "روبن نيلسون: نظام الملف الإجرامي يوسّع خيارات اللعب في GTA VI",
-      "action": "add",
-      "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7002, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
-    },
-    {
-      "category": "news",
-      "title": "متسابق سابق في جران توريزمو ساهم في ضبط فيزياء السيارات في GTA VI",
+      "title": "دليل مهمة حياة أخرى: كيف تكمل مهمة الفصل الرابع في GTA VI",
       "action": "add",
       "status": "accepted"
-    },
-    {
-      "category": "news",
-      "title": "نتائج خيار \"صبي المسبح\" في مهمة الكلمة الآمنة: تأثير محدود على العلاقة",
-      "action": "update",
-      "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7037, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
     }
   ]
 }
