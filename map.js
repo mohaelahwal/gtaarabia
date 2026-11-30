@@ -1,3 +1,4 @@
+import {mountMobileMap} from './assets/map-mobile/mobile.js';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = path => new URL(path, import.meta.url).href;
 const storageKey = 'gta-arabia-map-progress-v2';
@@ -76,6 +77,7 @@ export function selectMapLocations(markers, {query='',hidden=[],hideFound=false,
 }
 
 export function mountMap({main,share}) {
+  if(window.matchMedia('(max-width:800px), (hover:none) and (pointer:coarse)').matches)return mountMobileMap({main,share});
   main.innerHTML = renderMapShell();
   const root = main.querySelector('.explorer');
   if (window.matchMedia('(max-width:800px)').matches) root.classList.add('sidebar-collapsed');
