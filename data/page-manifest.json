@@ -45,6 +45,31 @@
     "title": "عن GTA Arabia"
   },
   {
+    "route": "post/gta6-chapter-5-guide",
+    "file": "articles/gta6-chapter-5-guide/index.html",
+    "title": "الفصل الخامس: الطريق إلى النهاية"
+  },
+  {
+    "route": "post/gta6-chapter-4-guide",
+    "file": "articles/gta6-chapter-4-guide/index.html",
+    "title": "الفصل الرابع: فايس سيتي تضيق على الجميع"
+  },
+  {
+    "route": "post/gta6-chapter-3-guide",
+    "file": "articles/gta6-chapter-3-guide/index.html",
+    "title": "الفصل الثالث: صعود تحت أضواء فايس سيتي"
+  },
+  {
+    "route": "post/gta6-chapter-2-guide",
+    "file": "articles/gta6-chapter-2-guide/index.html",
+    "title": "الفصل الثاني: الهروب من بورت غيلهورن"
+  },
+  {
+    "route": "post/gta6-chapter-1-guide",
+    "file": "articles/gta6-chapter-1-guide/index.html",
+    "title": "الفصل الأول: بداية في ليونيدا كيز"
+  },
+  {
     "route": "post/2026-11-30-gta6-xbox-mythic-achievement-first",
     "file": "articles/2026-11-30-gta6-xbox-mythic-achievement-first/index.html",
     "title": "أول لاعب على إكس بوكس يكمل GTA VI ويحصل على الإنجاز الأسطوري"
@@ -873,6 +898,126 @@
     "route": "character/15",
     "file": "characters/stefani/index.html",
     "title": "ستيفاني"
+  },
+  {
+    "route": "vehicle/rare-pegassi-gold-rope-infernus-vi",
+    "file": "vehicles/rare-pegassi-gold-rope-infernus-vi/index.html",
+    "title": "Pegassi Gold Rope Infernus"
+  },
+  {
+    "route": "vehicle/rare-vapid-firebug-dominator-vi",
+    "file": "vehicles/rare-vapid-firebug-dominator-vi/index.html",
+    "title": "Vapid Firebug Dominator"
+  },
+  {
+    "route": "vehicle/rare-bravado-alpha-bison-vi",
+    "file": "vehicles/rare-bravado-alpha-bison-vi/index.html",
+    "title": "Bravado Alpha Bison"
+  },
+  {
+    "route": "vehicle/rare-canis-nancy-s-crawler-vi",
+    "file": "vehicles/rare-canis-nancy-s-crawler-vi/index.html",
+    "title": "Canis Nancy's Crawler"
+  },
+  {
+    "route": "vehicle/rare-albany-verdant-buccaneer-vi",
+    "file": "vehicles/rare-albany-verdant-buccaneer-vi/index.html",
+    "title": "Albany Verdant Buccaneer"
+  },
+  {
+    "route": "vehicle/rare-declasse-flower-powered-rancher-vi",
+    "file": "vehicles/rare-declasse-flower-powered-rancher-vi/index.html",
+    "title": "Declasse Flower Powered Rancher"
+  },
+  {
+    "route": "vehicle/rare-albany-driveshaft-devanity-vi",
+    "file": "vehicles/rare-albany-driveshaft-devanity-vi/index.html",
+    "title": "Albany DriveShaft Devanity"
+  },
+  {
+    "route": "vehicle/rare-vapid-beer-monster-marshall-vi",
+    "file": "vehicles/rare-vapid-beer-monster-marshall-vi/index.html",
+    "title": "Vapid Beer Monster Marshall"
+  },
+  {
+    "route": "vehicle/rare-vapid-smuggler-caracara-vi",
+    "file": "vehicles/rare-vapid-smuggler-caracara-vi/index.html",
+    "title": "Vapid Smuggler Caracara"
+  },
+  {
+    "route": "vehicle/rare-bravado-copperheads-gauntlet-vi",
+    "file": "vehicles/rare-bravado-copperheads-gauntlet-vi/index.html",
+    "title": "Bravado Copperheads Gauntlet"
+  },
+  {
+    "route": "vehicle/rare-bravado-devil-s-rope-gauntlet-vi",
+    "file": "vehicles/rare-bravado-devil-s-rope-gauntlet-vi/index.html",
+    "title": "Bravado Devil's Rope Gauntlet"
+  },
+  {
+    "route": "vehicle/rare-classique-emancipator-stallion-vi",
+    "file": "vehicles/rare-classique-emancipator-stallion-vi/index.html",
+    "title": "Classique Emancipator Stallion"
+  },
+  {
+    "route": "vehicle/rare-lcc-monarch-avarus-vi",
+    "file": "vehicles/rare-lcc-monarch-avarus-vi/index.html",
+    "title": "LCC Monarch Avarus"
+  },
+  {
+    "route": "vehicle/rare-nagasaki-hung-carbon-rs-vi",
+    "file": "vehicles/rare-nagasaki-hung-carbon-rs-vi/index.html",
+    "title": "Nagasaki Hung Carbon RS"
+  },
+  {
+    "route": "vehicle/rare-sirius-holdout-sungrazer-vi",
+    "file": "vehicles/rare-sirius-holdout-sungrazer-vi/index.html",
+    "title": "Sirius Holdout Sungrazer"
+  },
+  {
+    "route": "vehicle/rare-western-searing-zombie-bobber-vi",
+    "file": "vehicles/rare-western-searing-zombie-bobber-vi/index.html",
+    "title": "Western Searing Zombie Bobber"
+  },
+  {
+    "route": "vehicle/rare-karin-busted-cheater-rebel-vi",
+    "file": "vehicles/rare-karin-busted-cheater-rebel-vi/index.html",
+    "title": "Karin Busted Cheater Rebel"
+  },
+  {
+    "route": "vehicle/rare-vapid-truth-justice-caracara-vi",
+    "file": "vehicles/rare-vapid-truth-justice-caracara-vi/index.html",
+    "title": "Vapid Truth & Justice Caracara"
+  },
+  {
+    "route": "vehicle/rare-walter-ghost-cruiser-vi",
+    "file": "vehicles/rare-walter-ghost-cruiser-vi/index.html",
+    "title": "Walter Ghost Cruiser"
+  },
+  {
+    "route": "vehicle/rare-declasse-martha-s-vamos-vi",
+    "file": "vehicles/rare-declasse-martha-s-vamos-vi/index.html",
+    "title": "Declasse Martha's Vamos"
+  },
+  {
+    "route": "vehicle/rare-del-perro-midsummer-erode-vi",
+    "file": "vehicles/rare-del-perro-midsummer-erode-vi/index.html",
+    "title": "Del Perro Midsummer Erode"
+  },
+  {
+    "route": "vehicle/rare-vapid-grady-s-slamvan-vi",
+    "file": "vehicles/rare-vapid-grady-s-slamvan-vi/index.html",
+    "title": "Vapid Grady's Slamvan"
+  },
+  {
+    "route": "vehicle/rare-bravado-third-eye-youga-vi",
+    "file": "vehicles/rare-bravado-third-eye-youga-vi/index.html",
+    "title": "Bravado Third Eye Youga"
+  },
+  {
+    "route": "vehicle/rare-maibatsu-myways-manchez-vi",
+    "file": "vehicles/rare-maibatsu-myways-manchez-vi/index.html",
+    "title": "Maibatsu MyWays Manchez"
   },
   {
     "route": "vehicle/wiki-mamba-gt-vi",
@@ -2505,14 +2650,599 @@
     "title": "بيفتا"
   },
   {
+    "route": "vehicle/confirmed-kit-car-vi",
+    "file": "vehicles/confirmed-kit-car-vi/index.html",
+    "title": "Kit Car"
+  },
+  {
+    "route": "vehicle/confirmed-lasso-1990-vi",
+    "file": "vehicles/confirmed-lasso-1990-vi/index.html",
+    "title": "Lasso (1990)"
+  },
+  {
+    "route": "vehicle/confirmed-schutzen-vi",
+    "file": "vehicles/confirmed-schutzen-vi/index.html",
+    "title": "Schutzen"
+  },
+  {
+    "route": "vehicle/confirmed-vitello-vi",
+    "file": "vehicles/confirmed-vitello-vi/index.html",
+    "title": "Vitello"
+  },
+  {
+    "route": "vehicle/confirmed-arcturus-1993-vi",
+    "file": "vehicles/confirmed-arcturus-1993-vi/index.html",
+    "title": "Arcturus (1993)"
+  },
+  {
+    "route": "vehicle/confirmed-devanity-1959-vi",
+    "file": "vehicles/confirmed-devanity-1959-vi/index.html",
+    "title": "Devanity (1959)"
+  },
+  {
+    "route": "vehicle/confirmed-dominator-1965-vi",
+    "file": "vehicles/confirmed-dominator-1965-vi/index.html",
+    "title": "Dominator (1965)"
+  },
+  {
+    "route": "vehicle/confirmed-transgressor-1967-vi",
+    "file": "vehicles/confirmed-transgressor-1967-vi/index.html",
+    "title": "Transgressor (1967)"
+  },
+  {
+    "route": "vehicle/confirmed-akane-vi",
+    "file": "vehicles/confirmed-akane-vi/index.html",
+    "title": "Akane"
+  },
+  {
+    "route": "vehicle/confirmed-sungrazer-1961-vi",
+    "file": "vehicles/confirmed-sungrazer-1961-vi/index.html",
+    "title": "Sungrazer (1961)"
+  },
+  {
+    "route": "vehicle/confirmed-animus-vi",
+    "file": "vehicles/confirmed-animus-vi/index.html",
+    "title": "Animus"
+  },
+  {
+    "route": "vehicle/confirmed-bogan-vi",
+    "file": "vehicles/confirmed-bogan-vi/index.html",
+    "title": "Bogan"
+  },
+  {
+    "route": "vehicle/confirmed-chavos-xs-vi",
+    "file": "vehicles/confirmed-chavos-xs-vi/index.html",
+    "title": "Chavos XS"
+  },
+  {
+    "route": "vehicle/confirmed-greta-vi",
+    "file": "vehicles/confirmed-greta-vi/index.html",
+    "title": "Greta"
+  },
+  {
+    "route": "vehicle/confirmed-grouse-1992-vi",
+    "file": "vehicles/confirmed-grouse-1992-vi/index.html",
+    "title": "Grouse (1992)"
+  },
+  {
+    "route": "vehicle/confirmed-schafter-s-vi",
+    "file": "vehicles/confirmed-schafter-s-vi/index.html",
+    "title": "Schafter S"
+  },
+  {
+    "route": "vehicle/confirmed-stanier-g2-vi",
+    "file": "vehicles/confirmed-stanier-g2-vi/index.html",
+    "title": "Stanier G2"
+  },
+  {
+    "route": "vehicle/confirmed-stanier-g2-taxi-vi",
+    "file": "vehicles/confirmed-stanier-g2-taxi-vi/index.html",
+    "title": "Stanier G2 (taxi)"
+  },
+  {
+    "route": "vehicle/confirmed-transient-vi",
+    "file": "vehicles/confirmed-transient-vi/index.html",
+    "title": "Transient"
+  },
+  {
+    "route": "vehicle/confirmed-woodland-1985-vi",
+    "file": "vehicles/confirmed-woodland-1985-vi/index.html",
+    "title": "Woodland (1985)"
+  },
+  {
+    "route": "vehicle/confirmed-allander-vi",
+    "file": "vehicles/confirmed-allander-vi/index.html",
+    "title": "Allander"
+  },
+  {
+    "route": "vehicle/confirmed-allander-taxi-vi",
+    "file": "vehicles/confirmed-allander-taxi-vi/index.html",
+    "title": "Allander (taxi)"
+  },
+  {
+    "route": "vehicle/confirmed-gresley-xt-vi",
+    "file": "vehicles/confirmed-gresley-xt-vi/index.html",
+    "title": "Gresley XT"
+  },
+  {
+    "route": "vehicle/confirmed-montagne-xl-vi",
+    "file": "vehicles/confirmed-montagne-xl-vi/index.html",
+    "title": "Montagne XL"
+  },
+  {
+    "route": "vehicle/confirmed-blast-vi",
+    "file": "vehicles/confirmed-blast-vi/index.html",
+    "title": "Blast"
+  },
+  {
+    "route": "vehicle/confirmed-bobcat-500-1955-vi",
+    "file": "vehicles/confirmed-bobcat-500-1955-vi/index.html",
+    "title": "Bobcat 500 (1955)"
+  },
+  {
+    "route": "vehicle/confirmed-crawler-1982-vi",
+    "file": "vehicles/confirmed-crawler-1982-vi/index.html",
+    "title": "Crawler (1982)"
+  },
+  {
+    "route": "vehicle/confirmed-montagne-pickup-vi",
+    "file": "vehicles/confirmed-montagne-pickup-vi/index.html",
+    "title": "Montagne Pickup"
+  },
+  {
+    "route": "vehicle/confirmed-reclaimer-1970-vi",
+    "file": "vehicles/confirmed-reclaimer-1970-vi/index.html",
+    "title": "Reclaimer (1970)"
+  },
+  {
+    "route": "vehicle/confirmed-sojourn-vi",
+    "file": "vehicles/confirmed-sojourn-vi/index.html",
+    "title": "Sojourn"
+  },
+  {
+    "route": "vehicle/confirmed-sojourn-taxi-vi",
+    "file": "vehicles/confirmed-sojourn-taxi-vi/index.html",
+    "title": "Sojourn (taxi)"
+  },
+  {
+    "route": "vehicle/confirmed-shifter-vi",
+    "file": "vehicles/confirmed-shifter-vi/index.html",
+    "title": "Shifter"
+  },
+  {
+    "route": "vehicle/confirmed-shuttle-vi",
+    "file": "vehicles/confirmed-shuttle-vi/index.html",
+    "title": "Shuttle"
+  },
+  {
+    "route": "vehicle/confirmed-spritz-vi",
+    "file": "vehicles/confirmed-spritz-vi/index.html",
+    "title": "Spritz"
+  },
+  {
+    "route": "vehicle/confirmed-trotter-1995-vi",
+    "file": "vehicles/confirmed-trotter-1995-vi/index.html",
+    "title": "Trotter (1995)"
+  },
+  {
+    "route": "vehicle/confirmed-d7700-vi",
+    "file": "vehicles/confirmed-d7700-vi/index.html",
+    "title": "D7700"
+  },
+  {
+    "route": "vehicle/confirmed-guardian-tx2-vi",
+    "file": "vehicles/confirmed-guardian-tx2-vi/index.html",
+    "title": "Guardian TX2"
+  },
+  {
+    "route": "vehicle/confirmed-mb2-10-vi",
+    "file": "vehicles/confirmed-mb2-10-vi/index.html",
+    "title": "MB2-10"
+  },
+  {
+    "route": "vehicle/confirmed-iota-vi",
+    "file": "vehicles/confirmed-iota-vi/index.html",
+    "title": "Iota"
+  },
+  {
+    "route": "vehicle/confirmed-b3000-excavator-vi",
+    "file": "vehicles/confirmed-b3000-excavator-vi/index.html",
+    "title": "B3000 Excavator"
+  },
+  {
+    "route": "vehicle/confirmed-th42-telehandler-vi",
+    "file": "vehicles/confirmed-th42-telehandler-vi/index.html",
+    "title": "TH42 Telehandler"
+  },
+  {
+    "route": "vehicle/confirmed-bison-900-police-vi",
+    "file": "vehicles/confirmed-bison-900-police-vi/index.html",
+    "title": "Bison 900 (police)"
+  },
+  {
+    "route": "vehicle/confirmed-blast-police-vi",
+    "file": "vehicles/confirmed-blast-police-vi/index.html",
+    "title": "Blast (police)"
+  },
+  {
+    "route": "vehicle/confirmed-crake-police-vi",
+    "file": "vehicles/confirmed-crake-police-vi/index.html",
+    "title": "Crake (police)"
+  },
+  {
+    "route": "vehicle/confirmed-garda-vi",
+    "file": "vehicles/confirmed-garda-vi/index.html",
+    "title": "Garda"
+  },
+  {
+    "route": "vehicle/confirmed-montagne-pickup-lifeguard-vi",
+    "file": "vehicles/confirmed-montagne-pickup-lifeguard-vi/index.html",
+    "title": "Montagne Pickup (lifeguard)"
+  },
+  {
+    "route": "vehicle/confirmed-police-montagne-vi",
+    "file": "vehicles/confirmed-police-montagne-vi/index.html",
+    "title": "Police Montagne"
+  },
+  {
+    "route": "vehicle/confirmed-police-stanier-g2-vi",
+    "file": "vehicles/confirmed-police-stanier-g2-vi/index.html",
+    "title": "Police Stanier G2"
+  },
+  {
+    "route": "vehicle/confirmed-pumper-vi",
+    "file": "vehicles/confirmed-pumper-vi/index.html",
+    "title": "Pumper"
+  },
+  {
+    "route": "vehicle/confirmed-rhode-police-vi",
+    "file": "vehicles/confirmed-rhode-police-vi/index.html",
+    "title": "Rhode (police)"
+  },
+  {
+    "route": "vehicle/confirmed-tempesta-police-vi",
+    "file": "vehicles/confirmed-tempesta-police-vi/index.html",
+    "title": "Tempesta (police)"
+  },
+  {
+    "route": "vehicle/confirmed-aphid-vi",
+    "file": "vehicles/confirmed-aphid-vi/index.html",
+    "title": "Aphid"
+  },
+  {
+    "route": "vehicle/confirmed-nimbe-vi",
+    "file": "vehicles/confirmed-nimbe-vi/index.html",
+    "title": "Nimbe"
+  },
+  {
+    "route": "vehicle/confirmed-ragno-vi",
+    "file": "vehicles/confirmed-ragno-vi/index.html",
+    "title": "Ragno"
+  },
+  {
+    "route": "vehicle/confirmed-sfb-1000-vi",
+    "file": "vehicles/confirmed-sfb-1000-vi/index.html",
+    "title": "SFB 1000"
+  },
+  {
+    "route": "vehicle/confirmed-erode-vi",
+    "file": "vehicles/confirmed-erode-vi/index.html",
+    "title": "Erode"
+  },
+  {
+    "route": "vehicle/confirmed-fan-e-vi",
+    "file": "vehicles/confirmed-fan-e-vi/index.html",
+    "title": "Fan-E"
+  },
+  {
+    "route": "vehicle/confirmed-500-vi",
+    "file": "vehicles/confirmed-500-vi/index.html",
+    "title": "500"
+  },
+  {
+    "route": "vehicle/confirmed-700-gt-vi",
+    "file": "vehicles/confirmed-700-gt-vi/index.html",
+    "title": "700 GT"
+  },
+  {
+    "route": "vehicle/confirmed-azure-vi",
+    "file": "vehicles/confirmed-azure-vi/index.html",
+    "title": "Azure"
+  },
+  {
+    "route": "vehicle/confirmed-cb69-vi",
+    "file": "vehicles/confirmed-cb69-vi/index.html",
+    "title": "CB69"
+  },
+  {
+    "route": "vehicle/confirmed-dibnah-vi",
+    "file": "vehicles/confirmed-dibnah-vi/index.html",
+    "title": "Dibnah"
+  },
+  {
+    "route": "vehicle/confirmed-flatdeck-vi",
+    "file": "vehicles/confirmed-flatdeck-vi/index.html",
+    "title": "Flatdeck"
+  },
+  {
+    "route": "vehicle/confirmed-fortune-vi",
+    "file": "vehicles/confirmed-fortune-vi/index.html",
+    "title": "Fortune"
+  },
+  {
+    "route": "vehicle/confirmed-hemming-vi",
+    "file": "vehicles/confirmed-hemming-vi/index.html",
+    "title": "Hemming"
+  },
+  {
+    "route": "vehicle/confirmed-nepa-vi",
+    "file": "vehicles/confirmed-nepa-vi/index.html",
+    "title": "Nepa"
+  },
+  {
+    "route": "vehicle/confirmed-pontoon-vi",
+    "file": "vehicles/confirmed-pontoon-vi/index.html",
+    "title": "Pontoon"
+  },
+  {
+    "route": "vehicle/confirmed-rhode-vi",
+    "file": "vehicles/confirmed-rhode-vi/index.html",
+    "title": "Rhode"
+  },
+  {
+    "route": "vehicle/confirmed-s23-ccs-vi",
+    "file": "vehicles/confirmed-s23-ccs-vi/index.html",
+    "title": "S23 CCS"
+  },
+  {
+    "route": "vehicle/confirmed-sea-enchantress-vi",
+    "file": "vehicles/confirmed-sea-enchantress-vi/index.html",
+    "title": "Sea Enchantress"
+  },
+  {
+    "route": "vehicle/confirmed-seacab-vi",
+    "file": "vehicles/confirmed-seacab-vi/index.html",
+    "title": "Seacab"
+  },
+  {
+    "route": "vehicle/confirmed-sedna-vi",
+    "file": "vehicles/confirmed-sedna-vi/index.html",
+    "title": "Sedna"
+  },
+  {
+    "route": "vehicle/confirmed-tao-vi",
+    "file": "vehicles/confirmed-tao-vi/index.html",
+    "title": "Tao"
+  },
+  {
+    "route": "vehicle/confirmed-torlan-vi",
+    "file": "vehicles/confirmed-torlan-vi/index.html",
+    "title": "Torlan"
+  },
+  {
+    "route": "vehicle/confirmed-015a-vi",
+    "file": "vehicles/confirmed-015a-vi/index.html",
+    "title": "015A"
+  },
+  {
+    "route": "vehicle/confirmed-police-maverick-civilian-vi",
+    "file": "vehicles/confirmed-police-maverick-civilian-vi/index.html",
+    "title": "Police Maverick (civilian)"
+  },
+  {
+    "route": "vehicle/confirmed-picador-vi",
+    "file": "vehicles/confirmed-picador-vi/index.html",
+    "title": "Picador"
+  },
+  {
+    "route": "vehicle/confirmed-penumbra-ff-vi",
+    "file": "vehicles/confirmed-penumbra-ff-vi/index.html",
+    "title": "Penumbra FF"
+  },
+  {
+    "route": "vehicle/confirmed-sentinel-1981-vi",
+    "file": "vehicles/confirmed-sentinel-1981-vi/index.html",
+    "title": "Sentinel (1981)"
+  },
+  {
+    "route": "vehicle/confirmed-schafter-v12-vi",
+    "file": "vehicles/confirmed-schafter-v12-vi/index.html",
+    "title": "Schafter V12"
+  },
+  {
+    "route": "vehicle/confirmed-marshall-vi",
+    "file": "vehicles/confirmed-marshall-vi/index.html",
+    "title": "Marshall"
+  },
+  {
+    "route": "vehicle/confirmed-wastelander-vi",
+    "file": "vehicles/confirmed-wastelander-vi/index.html",
+    "title": "Wastelander"
+  },
+  {
+    "route": "vehicle/confirmed-journey-1978-vi",
+    "file": "vehicles/confirmed-journey-1978-vi/index.html",
+    "title": "Journey (1978)"
+  },
+  {
+    "route": "vehicle/confirmed-rumpo-vi",
+    "file": "vehicles/confirmed-rumpo-vi/index.html",
+    "title": "Rumpo"
+  },
+  {
+    "route": "vehicle/confirmed-benson-1997-vi",
+    "file": "vehicles/confirmed-benson-1997-vi/index.html",
+    "title": "Benson (1997)"
+  },
+  {
+    "route": "vehicle/confirmed-biff-vi",
+    "file": "vehicles/confirmed-biff-vi/index.html",
+    "title": "Biff"
+  },
+  {
+    "route": "vehicle/confirmed-phantom-custom-1981-vi",
+    "file": "vehicles/confirmed-phantom-custom-1981-vi/index.html",
+    "title": "Phantom Custom (1981)"
+  },
+  {
+    "route": "vehicle/confirmed-rubble-vi",
+    "file": "vehicles/confirmed-rubble-vi/index.html",
+    "title": "Rubble"
+  },
+  {
+    "route": "vehicle/confirmed-yankee-1980-vi",
+    "file": "vehicles/confirmed-yankee-1980-vi/index.html",
+    "title": "Yankee (1980)"
+  },
+  {
+    "route": "vehicle/confirmed-bus-vi",
+    "file": "vehicles/confirmed-bus-vi/index.html",
+    "title": "Bus"
+  },
+  {
+    "route": "vehicle/confirmed-rental-bus-vi",
+    "file": "vehicles/confirmed-rental-bus-vi/index.html",
+    "title": "Rental Bus"
+  },
+  {
+    "route": "vehicle/confirmed-police-lowline-vi",
+    "file": "vehicles/confirmed-police-lowline-vi/index.html",
+    "title": "Police Lowline"
+  },
+  {
+    "route": "vehicle/confirmed-fcr-1000-vi",
+    "file": "vehicles/confirmed-fcr-1000-vi/index.html",
+    "title": "FCR 1000"
+  },
+  {
+    "route": "vehicle/confirmed-mallard-vi",
+    "file": "vehicles/confirmed-mallard-vi/index.html",
+    "title": "Mallard"
+  },
+  {
+    "route": "weapon/rare-assassin-nipper-38-vi",
+    "file": "weapons/rare-assassin-nipper-38-vi/index.html",
+    "title": "Assassin Nipper .38"
+  },
+  {
+    "route": "weapon/rare-smuggler-gorse-425-vi",
+    "file": "weapons/rare-smuggler-gorse-425-vi/index.html",
+    "title": "Smuggler Gorse 425"
+  },
+  {
+    "route": "weapon/rare-marabunta-grande-hobo-vi",
+    "file": "weapons/rare-marabunta-grande-hobo-vi/index.html",
+    "title": "Marabunta Grande Hobo"
+  },
+  {
+    "route": "weapon/rare-unpacked-comshot-12-vi",
+    "file": "weapons/rare-unpacked-comshot-12-vi/index.html",
+    "title": "Unpacked Comshot 12"
+  },
+  {
+    "route": "weapon/rare-kingfishers-laird-350-vi",
+    "file": "weapons/rare-kingfishers-laird-350-vi/index.html",
+    "title": "Kingfishers Laird 350"
+  },
+  {
+    "route": "weapon/rare-black-eagle-import-m306-tmr-vi",
+    "file": "weapons/rare-black-eagle-import-m306-tmr-vi/index.html",
+    "title": "Black Eagle Import M306 TMR"
+  },
+  {
+    "route": "weapon/rare-darknite-drifter-vi",
+    "file": "weapons/rare-darknite-drifter-vi/index.html",
+    "title": "Darknite Drifter"
+  },
+  {
+    "route": "weapon/rare-crabshack-vf5-vi",
+    "file": "weapons/rare-crabshack-vf5-vi/index.html",
+    "title": "Crabshack VF5"
+  },
+  {
+    "route": "weapon/rare-swamp-bait-akulus-vi",
+    "file": "weapons/rare-swamp-bait-akulus-vi/index.html",
+    "title": "Swamp Bait Akulus"
+  },
+  {
+    "route": "weapon/rare-conspiracist-type-9-smg-vi",
+    "file": "weapons/rare-conspiracist-type-9-smg-vi/index.html",
+    "title": "Conspiracist Type 9 SMG"
+  },
+  {
+    "route": "weapon/rare-buntosaurus-bat-vi",
+    "file": "weapons/rare-buntosaurus-bat-vi/index.html",
+    "title": "Buntosaurus Bat"
+  },
+  {
+    "route": "weapon/rare-cockroach-xtreme-556-assault-rifle-vi",
+    "file": "weapons/rare-cockroach-xtreme-556-assault-rifle-vi/index.html",
+    "title": "Cockroach Xtreme 556 Assault Rifle"
+  },
+  {
+    "route": "weapon/rare-drug-mule-kz-59-vi",
+    "file": "weapons/rare-drug-mule-kz-59-vi/index.html",
+    "title": "Drug Mule KZ-59"
+  },
+  {
+    "route": "weapon/rare-scrapper-vf5c-vi",
+    "file": "weapons/rare-scrapper-vf5c-vi/index.html",
+    "title": "Scrapper VF5C"
+  },
+  {
+    "route": "weapon/rare-chromium-w-10-vi",
+    "file": "weapons/rare-chromium-w-10-vi/index.html",
+    "title": "Chromium W-10"
+  },
+  {
+    "route": "weapon/rare-martha-s-1922-pistol-vi",
+    "file": "weapons/rare-martha-s-1922-pistol-vi/index.html",
+    "title": "Martha's 1922 Pistol"
+  },
+  {
+    "route": "weapon/rare-kolt-associates-556-vi",
+    "file": "weapons/rare-kolt-associates-556-vi/index.html",
+    "title": "Kolt & Associates 556"
+  },
+  {
+    "route": "weapon/rare-kingpin-heathen-vi",
+    "file": "weapons/rare-kingpin-heathen-vi/index.html",
+    "title": "Kingpin Heathen"
+  },
+  {
+    "route": "weapon/rare-turnt-nipper-38-vi",
+    "file": "weapons/rare-turnt-nipper-38-vi/index.html",
+    "title": "Turnt Nipper .38"
+  },
+  {
+    "route": "weapon/rare-couch-potato-mustang-357-vi",
+    "file": "weapons/rare-couch-potato-mustang-357-vi/index.html",
+    "title": "Couch Potato Mustang .357"
+  },
+  {
+    "route": "weapon/rare-basher-gorse-425-vi",
+    "file": "weapons/rare-basher-gorse-425-vi/index.html",
+    "title": "Basher Gorse 425"
+  },
+  {
+    "route": "weapon/rare-hellspawn-comshot-12-vi",
+    "file": "weapons/rare-hellspawn-comshot-12-vi/index.html",
+    "title": "Hellspawn Comshot 12"
+  },
+  {
+    "route": "weapon/rare-stoner-k17-mcd-vi",
+    "file": "weapons/rare-stoner-k17-mcd-vi/index.html",
+    "title": "Stoner K17 MCD"
+  },
+  {
+    "route": "weapon/rare-donnie-s-h-l-38-vi",
+    "file": "weapons/rare-donnie-s-h-l-38-vi/index.html",
+    "title": "Donnie's H&L .38"
+  },
+  {
     "route": "weapon/baseball-bat-vi",
     "file": "weapons/baseball-bat-vi/index.html",
     "title": "مضرب البيسبول"
-  },
-  {
-    "route": "weapon/fishing-rod-vi",
-    "file": "weapons/fishing-rod-vi/index.html",
-    "title": "صنارة الصيد"
   },
   {
     "route": "weapon/hammer-vi",
@@ -2528,6 +3258,51 @@
     "route": "weapon/mini-golf-club-vi",
     "file": "weapons/mini-golf-club-vi/index.html",
     "title": "عصا الغولف المصغّر"
+  },
+  {
+    "route": "weapon/confirmed-knuckle-dusters-vi",
+    "file": "weapons/confirmed-knuckle-dusters-vi/index.html",
+    "title": "Knuckle Dusters"
+  },
+  {
+    "route": "weapon/confirmed-bushcraft-knife-vi",
+    "file": "weapons/confirmed-bushcraft-knife-vi/index.html",
+    "title": "Bushcraft Knife"
+  },
+  {
+    "route": "weapon/confirmed-combat-knife-vi",
+    "file": "weapons/confirmed-combat-knife-vi/index.html",
+    "title": "Combat Knife"
+  },
+  {
+    "route": "weapon/confirmed-diving-knife-vi",
+    "file": "weapons/confirmed-diving-knife-vi/index.html",
+    "title": "Diving Knife"
+  },
+  {
+    "route": "weapon/confirmed-edc-knife-vi",
+    "file": "weapons/confirmed-edc-knife-vi/index.html",
+    "title": "EDC Knife"
+  },
+  {
+    "route": "weapon/confirmed-hunting-knife-vi",
+    "file": "weapons/confirmed-hunting-knife-vi/index.html",
+    "title": "Hunting Knife"
+  },
+  {
+    "route": "weapon/confirmed-survival-knife-vi",
+    "file": "weapons/confirmed-survival-knife-vi/index.html",
+    "title": "Survival Knife"
+  },
+  {
+    "route": "weapon/confirmed-switchblade-vi",
+    "file": "weapons/confirmed-switchblade-vi/index.html",
+    "title": "Switchblade"
+  },
+  {
+    "route": "weapon/confirmed-schlamn-drx-vi",
+    "file": "weapons/confirmed-schlamn-drx-vi/index.html",
+    "title": "Schlamn DRX"
   },
   {
     "route": "weapon/es9-vi",
@@ -2555,24 +3330,99 @@
     "title": "نيبر ‎.38"
   },
   {
-    "route": "weapon/pistol-vi",
-    "file": "weapons/pistol-vi/index.html",
-    "title": "المسدس"
+    "route": "weapon/confirmed-klose-k17-mcd-vi",
+    "file": "weapons/confirmed-klose-k17-mcd-vi/index.html",
+    "title": "Klose K17 MCD"
   },
   {
-    "route": "weapon/capo-pistol-vi",
-    "file": "weapons/capo-pistol-vi/index.html",
-    "title": "مسدس كابو"
+    "route": "weapon/confirmed-girardi-es18-vi",
+    "file": "weapons/confirmed-girardi-es18-vi/index.html",
+    "title": "Girardi ES18"
   },
   {
-    "route": "weapon/850-vi",
-    "file": "weapons/850-vi/index.html",
-    "title": "شوزن 850"
+    "route": "weapon/confirmed-wortham-wcr1-vi",
+    "file": "weapons/confirmed-wortham-wcr1-vi/index.html",
+    "title": "Wortham WCR1"
   },
   {
-    "route": "weapon/stoeger-longfowler-inspired-shotgun-vi",
-    "file": "weapons/stoeger-longfowler-inspired-shotgun-vi/index.html",
-    "title": "شوزن بتصميم Stoeger Longfowler"
+    "route": "weapon/confirmed-duke-1922-vi",
+    "file": "weapons/confirmed-duke-1922-vi/index.html",
+    "title": "Duke 1922"
+  },
+  {
+    "route": "weapon/confirmed-scorpio-akulus-vi",
+    "file": "weapons/confirmed-scorpio-akulus-vi/index.html",
+    "title": "Scorpio Akulus"
+  },
+  {
+    "route": "weapon/confirmed-hawk-little-38-vi",
+    "file": "weapons/confirmed-hawk-little-38-vi/index.html",
+    "title": "Hawk & Little .38"
+  },
+  {
+    "route": "weapon/confirmed-fairview-kalinga-50-vi",
+    "file": "weapons/confirmed-fairview-kalinga-50-vi/index.html",
+    "title": "Fairview Kalinga .50"
+  },
+  {
+    "route": "weapon/confirmed-girardi-az1200-vi",
+    "file": "weapons/confirmed-girardi-az1200-vi/index.html",
+    "title": "Girardi AZ1200"
+  },
+  {
+    "route": "weapon/confirmed-shrewsbury-drifter-vi",
+    "file": "weapons/confirmed-shrewsbury-drifter-vi/index.html",
+    "title": "Shrewsbury Drifter"
+  },
+  {
+    "route": "weapon/confirmed-fortune-son-gorse-425-vi",
+    "file": "weapons/confirmed-fortune-son-gorse-425-vi/index.html",
+    "title": "Fortune & Son Gorse 425"
+  },
+  {
+    "route": "weapon/confirmed-shrewsbury-hobo-vi",
+    "file": "weapons/confirmed-shrewsbury-hobo-vi/index.html",
+    "title": "Shrewsbury Hobo"
+  },
+  {
+    "route": "weapon/confirmed-mason-keen-longshot-vi",
+    "file": "weapons/confirmed-mason-keen-longshot-vi/index.html",
+    "title": "Mason & Keen Longshot"
+  },
+  {
+    "route": "weapon/confirmed-fortune-son-moreland-850-vi",
+    "file": "weapons/confirmed-fortune-son-moreland-850-vi/index.html",
+    "title": "Fortune & Son Moreland 850"
+  },
+  {
+    "route": "weapon/confirmed-mason-keen-shortstraw-vi",
+    "file": "weapons/confirmed-mason-keen-shortstraw-vi/index.html",
+    "title": "Mason & Keen Shortstraw"
+  },
+  {
+    "route": "weapon/confirmed-girardi-super400-vi",
+    "file": "weapons/confirmed-girardi-super400-vi/index.html",
+    "title": "Girardi Super400"
+  },
+  {
+    "route": "weapon/confirmed-girardi-verro-vi",
+    "file": "weapons/confirmed-girardi-verro-vi/index.html",
+    "title": "Girardi Verro"
+  },
+  {
+    "route": "weapon/confirmed-goodwin-comshot-12-vi",
+    "file": "weapons/confirmed-goodwin-comshot-12-vi/index.html",
+    "title": "Goodwin Comshot 12"
+  },
+  {
+    "route": "weapon/confirmed-koslov-kvga-12-vi",
+    "file": "weapons/confirmed-koslov-kvga-12-vi/index.html",
+    "title": "Koslov KVGA-12"
+  },
+  {
+    "route": "weapon/confirmed-deever-tech-dsg-vi",
+    "file": "weapons/confirmed-deever-tech-dsg-vi/index.html",
+    "title": "Deever Tech DSG"
   },
   {
     "route": "weapon/dw9-vi",
@@ -2580,19 +3430,34 @@
     "title": "رشاش DW9"
   },
   {
-    "route": "weapon/br-gger-thomet-mp9-inspired-submachine-gun-vi",
-    "file": "weapons/br-gger-thomet-mp9-inspired-submachine-gun-vi/index.html",
-    "title": "رشاش بتصميم MP9"
+    "route": "weapon/confirmed-zhang-wu-type-9-vi",
+    "file": "weapons/confirmed-zhang-wu-type-9-vi/index.html",
+    "title": "Zhang Wu Type 9"
   },
   {
-    "route": "weapon/heckler-koch-mp5-40-inspired-submachine-gun-vi",
-    "file": "weapons/heckler-koch-mp5-40-inspired-submachine-gun-vi/index.html",
-    "title": "رشاش بتصميم MP5/40"
+    "route": "weapon/confirmed-bzi-vatra-vi",
+    "file": "weapons/confirmed-bzi-vatra-vi/index.html",
+    "title": "BZI Vatra"
   },
   {
-    "route": "weapon/mac-11-inspired-submachine-gun-vi",
-    "file": "weapons/mac-11-inspired-submachine-gun-vi/index.html",
-    "title": "رشاش بتصميم MAC-11"
+    "route": "weapon/confirmed-vom-feuer-vf5-vi",
+    "file": "weapons/confirmed-vom-feuer-vf5-vi/index.html",
+    "title": "Vom Feuer VF5"
+  },
+  {
+    "route": "weapon/confirmed-wortham-w-10-vi",
+    "file": "weapons/confirmed-wortham-w-10-vi/index.html",
+    "title": "Wortham W-10"
+  },
+  {
+    "route": "weapon/confirmed-vom-feuer-vf5c-vi",
+    "file": "weapons/confirmed-vom-feuer-vf5c-vi/index.html",
+    "title": "Vom Feuer VF5C"
+  },
+  {
+    "route": "weapon/confirmed-adb-pd-90-vi",
+    "file": "weapons/confirmed-adb-pd-90-vi/index.html",
+    "title": "ADB PD-90"
   },
   {
     "route": "weapon/assault-rifle-vi",
@@ -2600,29 +3465,34 @@
     "title": "البندقية الهجومية"
   },
   {
-    "route": "weapon/556-vi",
-    "file": "weapons/556-vi/index.html",
-    "title": "بندقية 556"
+    "route": "weapon/confirmed-duke-556-vi",
+    "file": "weapons/confirmed-duke-556-vi/index.html",
+    "title": "Duke 556"
   },
   {
-    "route": "weapon/duke-special-ops-carbine-vi",
-    "file": "weapons/duke-special-ops-carbine-vi/index.html",
-    "title": "كاربين ديوك للعمليات الخاصة"
+    "route": "weapon/confirmed-adb-fra-vi",
+    "file": "weapons/confirmed-adb-fra-vi/index.html",
+    "title": "ADB FRA"
   },
   {
-    "route": "weapon/duke-assault-sniper-rifle-vi",
-    "file": "weapons/duke-assault-sniper-rifle-vi/index.html",
-    "title": "بندقية قنص ديوك الهجومية"
+    "route": "weapon/confirmed-koslov-hind-vi",
+    "file": "weapons/confirmed-koslov-hind-vi/index.html",
+    "title": "Koslov Hind"
   },
   {
-    "route": "weapon/remington-700-bdl-inspired-rifle-vi",
-    "file": "weapons/remington-700-bdl-inspired-rifle-vi/index.html",
-    "title": "بندقية بتصميم Remington 700 BDL"
+    "route": "weapon/confirmed-hillinger-heathen-vi",
+    "file": "weapons/confirmed-hillinger-heathen-vi/index.html",
+    "title": "Hillinger Heathen"
   },
   {
-    "route": "weapon/ruger-10-22-inspired-rifle-vi",
-    "file": "weapons/ruger-10-22-inspired-rifle-vi/index.html",
-    "title": "بندقية بتصميم Ruger 10/22"
+    "route": "weapon/confirmed-vom-feuer-vf-g1-vi",
+    "file": "weapons/confirmed-vom-feuer-vf-g1-vi/index.html",
+    "title": "Vom Feuer VF-G1"
+  },
+  {
+    "route": "weapon/confirmed-hawk-little-mediator-vi",
+    "file": "weapons/confirmed-hawk-little-mediator-vi/index.html",
+    "title": "Hawk & Little Mediator"
   },
   {
     "route": "weapon/springfield-armory-m1a-inspired-rifle-vi",
@@ -2630,9 +3500,74 @@
     "title": "بندقية بتصميم Springfield M1A"
   },
   {
+    "route": "weapon/confirmed-wortham-w-14-vi",
+    "file": "weapons/confirmed-wortham-w-14-vi/index.html",
+    "title": "Wortham W-14"
+  },
+  {
+    "route": "weapon/confirmed-hillinger-m306-tmr-vi",
+    "file": "weapons/confirmed-hillinger-m306-tmr-vi/index.html",
+    "title": "Hillinger M306 TMR"
+  },
+  {
+    "route": "weapon/confirmed-wortham-w-22-vi",
+    "file": "weapons/confirmed-wortham-w-22-vi/index.html",
+    "title": "Wortham W-22"
+  },
+  {
+    "route": "weapon/confirmed-fortune-son-laird-350-vi",
+    "file": "weapons/confirmed-fortune-son-laird-350-vi/index.html",
+    "title": "Fortune & Son Laird 350"
+  },
+  {
+    "route": "weapon/confirmed-shrewsbury-sm-69-vi",
+    "file": "weapons/confirmed-shrewsbury-sm-69-vi/index.html",
+    "title": "Shrewsbury SM-69"
+  },
+  {
+    "route": "weapon/confirmed-shrewsbury-sms-01-vi",
+    "file": "weapons/confirmed-shrewsbury-sms-01-vi/index.html",
+    "title": "Shrewsbury SMS-01"
+  },
+  {
+    "route": "weapon/confirmed-fairview-ff-sr-vi",
+    "file": "weapons/confirmed-fairview-ff-sr-vi/index.html",
+    "title": "Fairview FF-SR"
+  },
+  {
+    "route": "weapon/confirmed-fairview-ff-50-vi",
+    "file": "weapons/confirmed-fairview-ff-50-vi/index.html",
+    "title": "Fairview FF-50"
+  },
+  {
+    "route": "weapon/confirmed-adb-m350-vi",
+    "file": "weapons/confirmed-adb-m350-vi/index.html",
+    "title": "ADB M350"
+  },
+  {
+    "route": "weapon/confirmed-goodwin-lmg-6-vi",
+    "file": "weapons/confirmed-goodwin-lmg-6-vi/index.html",
+    "title": "Goodwin LMG 6"
+  },
+  {
+    "route": "weapon/confirmed-hillinger-boomer-vi",
+    "file": "weapons/confirmed-hillinger-boomer-vi/index.html",
+    "title": "Hillinger Boomer"
+  },
+  {
     "route": "weapon/grenade-launcher-vi",
     "file": "weapons/grenade-launcher-vi/index.html",
     "title": "قاذف القنابل"
+  },
+  {
+    "route": "weapon/confirmed-frag-grenade-vi",
+    "file": "weapons/confirmed-frag-grenade-vi/index.html",
+    "title": "Frag Grenade"
+  },
+  {
+    "route": "weapon/confirmed-sticky-bombs-vi",
+    "file": "weapons/confirmed-sticky-bombs-vi/index.html",
+    "title": "Sticky Bombs"
   },
   {
     "route": "weapon/jerry-can-vi",

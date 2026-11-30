@@ -1,0 +1,32 @@
+[
+  {
+    "chapter": 1,
+    "source": "https://gta.wiki/images/thumb/GoneFishing-GTAVI-Thumbnail.png/800px-GoneFishing-GTAVI-Thumbnail.png?f5b02",
+    "file": "assets/chapters/chapter-1.webp",
+    "credit": "Game image © Rockstar Games, hosted by GTA Wiki; illustrative chapter cover"
+  },
+  {
+    "chapter": 2,
+    "source": "https://gta.wiki/images/thumb/CheckingOut-GTAVI-Thumbnail.png/800px-CheckingOut-GTAVI-Thumbnail.png?c3281",
+    "file": "assets/chapters/chapter-2.webp",
+    "credit": "Game image © Rockstar Games, hosted by GTA Wiki; illustrative chapter cover"
+  },
+  {
+    "chapter": 3,
+    "source": "https://gta.wiki/images/thumb/TheCartelHeist-GTAVI-Thumbnail.png/800px-TheCartelHeist-GTAVI-Thumbnail.png?66b40",
+    "file": "assets/chapters/chapter-3.webp",
+    "credit": "Game image © Rockstar Games, hosted by GTA Wiki; illustrative chapter cover"
+  },
+  {
+    "chapter": 4,
+    "source": "https://gta.wiki/images/thumb/StartingFromZero-GTAVI-Thumbnail.png/800px-StartingFromZero-GTAVI-Thumbnail.png?e10d8",
+    "file": "assets/chapters/chapter-4.webp",
+    "credit": "Game image © Rockstar Games, hosted by GTA Wiki; illustrative chapter cover"
+  },
+  {
+    "chapter": 5,
+    "source": "https://gta.wiki/images/thumb/TheEndOfTheRoad-GTAVI-Thumbnail.png/800px-TheEndOfTheRoad-GTAVI-Thumbnail.png?bd02f",
+    "file": "assets/chapters/chapter-5.webp",
+    "credit": "Game image © Rockstar Games, hosted by GTA Wiki; illustrative chapter cover"
+  }
+]

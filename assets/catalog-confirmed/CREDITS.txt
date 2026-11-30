@@ -1,0 +1,3 @@
+Game images © Rockstar Games. Gallery image references: GTA Wiki. Factual model names checked against current GTA VI galleries. Arabic summaries by GTA Arabia.
+Rare-location records adapted from GTABase / gtadb.org and contributors, CC BY 4.0: https://www.gtabase.com/gta-6/map/ . Source contributor names are retained in data/catalog.json.
+https://creativecommons.org/licenses/by/4.0/
