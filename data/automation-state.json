@@ -39,48 +39,49 @@
     "33ea3beeae349b6e6fbdadebdc2b6b253631a2042211649e8c16e126b8a3a86c",
     "bd9fe3f813e8b0b4c2cc8b4011c5fba06f2dd4d844d579471c4f8caee114d4aa",
     "7bc7fa5ce46c2e209163813bbd051be85e3f0147928fb1bab1e1851cbbd0b3a4",
-    "58245da673c94f928716a79e17f19b18e23555df3e418712554fd817e32081b1"
+    "58245da673c94f928716a79e17f19b18e23555df3e418712554fd817e32081b1",
+    "7bf4b3042750136beb68c3bafcc856a047b89b394b0793fb696ddc1251d6fbcb"
   ],
   "daily": {
-    "2026-12-03": {
+    "2026-12-07": {
       "news": 1
     }
   },
-  "lastRun": "2026-12-03T03:31:12.274Z",
+  "lastRun": "2026-12-07T14:47:55.364Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "دليل جديد: رمز خزانة نوفي أوتو في GTA VI",
-      "action": "add",
-      "status": "accepted"
-    },
-    {
-      "category": "news",
-      "title": "تقرير: تكلفة ترخيص موسيقى GTA VI تتجاوز 11 مليون دولار",
+      "title": "روبن نيلسون: غضب الشخصيات في GTA VI يعكس واقعاً ساخراً",
       "action": "add",
       "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7035, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7537, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
     },
     {
       "category": "news",
-      "title": "دليل جديد: رمز خزانة جينجاكس غاراچ في GTA VI",
+      "title": "أداء حي خاص لموسيقى GTA VI في جوائز الألعاب 2026",
       "action": "add",
       "status": "held",
       "reason": "Exact supporting evidence required"
     },
     {
       "category": "news",
-      "title": "روبن نيلسون: GTA VI كادت تضم ثلاثة أبطال قبل الاستقرار على جيسون ولوسيا",
+      "title": "معدّلون يكتشفون ملفات الثلج في GTA VI ويوقدون تكهنات حول حدث موسمي",
       "action": "add",
       "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7402, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+      "reason": "Media HTTP 404"
     },
     {
       "category": "news",
-      "title": "GTA VI تؤثر بعمق على مبيعات ألعاب PS5 الأخرى",
+      "title": "دليل مهمة بناء الفريق: كيف تتغلب على قتال القفص في GTA VI",
       "action": "add",
       "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7017, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7087, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
+    },
+    {
+      "category": "news",
+      "title": "دليل مهمة طريقة التسليم: التسلل إلى مطار فايس سيتي في GTA VI",
+      "action": "add",
+      "status": "accepted"
     }
   ]
 }
