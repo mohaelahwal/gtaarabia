@@ -42,31 +42,26 @@
     "58245da673c94f928716a79e17f19b18e23555df3e418712554fd817e32081b1",
     "7bf4b3042750136beb68c3bafcc856a047b89b394b0793fb696ddc1251d6fbcb",
     "678df58026deb211442ce2d18e18d27b025f87f932d4d7cefac48ad57f21fbca",
-    "8967f4ef0b7cee0f6c755fe5c8cda5b9db0af7bf2cb23f89ff0b56c458f7b12c"
+    "8967f4ef0b7cee0f6c755fe5c8cda5b9db0af7bf2cb23f89ff0b56c458f7b12c",
+    "90e26f6df2bb0f3848e7d72d3703e8fb883a4ff88d2e6d730c978a5aff921808",
+    "a36315a8825d04da90b6614a73ff56954f3f23f1529c538398f9fec448a15976"
   ],
   "daily": {
-    "2026-12-08": {
+    "2026-12-27": {
       "news": 2
     }
   },
-  "lastRun": "2026-12-08T15:14:23.954Z",
+  "lastRun": "2026-12-27T10:40:07.800Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "دليل جديد: موقع سيارة بفايستر غراولر في GTA VI",
+      "title": "مطوّرون: GTA VI حجة قاطعة ضد الذكاء الاصطناعي",
       "action": "add",
       "status": "accepted"
     },
     {
       "category": "news",
-      "title": "فرقة جاستيس تكشف تفاصيل تأليف الموسيقى التصويرية لـ GTA VI",
-      "action": "add",
-      "status": "held",
-      "reason": "Groq HTTP 413: Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6w4acvjenat6gnr8n3a1snk` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7594, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing. No automatic retry."
-    },
-    {
-      "category": "news",
-      "title": "دليل جديد: موقع سيارة بكنغهام ويندسور دروب في GTA VI",
+      "title": "دليل الأسرار والمهام الخفية في GTA VI",
       "action": "add",
       "status": "accepted"
     }
