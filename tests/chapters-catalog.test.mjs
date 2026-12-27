@@ -8,8 +8,8 @@ test('five ordered chapter guides have story, completion, collecting, finale and
 });
 test('rare badges correspond to real standout or unique locations and every rare record has a usable image',async()=>{
  for(const [key,category] of [['vehicles','standout-vehicle'],['weapons','unique-weapon']]){
-  const rare=catalog[key].filter(i=>i.rare);assert.equal(rare.length,24);
-  for(const i of rare){const pin=markers.find(m=>m.id===i.mapLocationId);assert.ok(pin);assert.equal(pin.category,category);assert.equal(i.name,pin.name);assert.equal(i.confirmed,true);assert.ok(i.rarityReason&&i.locationDescription);assert.ok((await fs.stat(i.image)).size>1000);}
+  const rare=catalog[key].filter(i=>i.rare);assert.ok(rare.length>=24);
+  for(const i of rare){const pin=markers.find(m=>m.id===i.mapLocationId);if(i.mapLocationId){assert.ok(pin);assert.equal(pin.category,category);assert.equal(i.name,pin.name)}else{assert.ok(i.acquisition?.chapter);assert.ok(i.acquisition.sourceURLs?.length);assert.ok(i.acquisition.steps?.length)}assert.equal(i.confirmed,true);assert.ok(i.rarityReason&&i.locationDescription);assert.ok((await fs.stat(i.image)).size>1000);}
  }
 });
 test('every new in-game confirmation has evidence, while old references stay separate',()=>{

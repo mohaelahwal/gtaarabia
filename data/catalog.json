@@ -493,6 +493,14 @@
       "description": "Bravado Devil's Rope Gauntlet: نسخة مميزة ذات هوية وموقع خاص في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "Hog Stars Garage خلف Big Joe’s Car Wash، أمبروسيا"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -503,10 +511,6 @@
         {
           "label": "الفئة",
           "value": "مركبات مميزة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         },
         {
           "label": "المجموعة",
@@ -523,10 +527,31 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "standout-vehicle-027",
-      "locationDescription": "افتح موقعها المحدد على خريطة ليونيدا؛ يمكنك حفظه كمكتشف بعد جمع النسخة.",
+      "locationDescription": "Hog Stars Garage خلف Big Joe’s Car Wash، أمبروسيا",
       "sourceDescription": "Set: Ripped & Shredded; Modded Bravado Gauntlet Hellfire with a custom livery, kept at an Ambrosia garage by the Final Chapter.",
       "imageCredit": "Amber Lucca",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "protection": {
+        "label": "زجاج مقاوم للرصاص",
+        "description": "يحمي الزجاج المغلق الراكب؛ الإطارات قابلة للثقب.",
+        "limits": "المحرك والهيكل يتضرران، والمتفجرات تدمر السيارة."
+      },
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "Hog Stars Garage خلف Big Joe’s Car Wash، أمبروسيا",
+        "requirements": "",
+        "retention": "لا جهاز تتبع؛ تحقق من توفر خدمة التسجيل.",
+        "steps": [
+          "اصعد من الحاوية الخلفية وادخل من فتحة السقف."
+        ],
+        "sourceURLs": [
+          "https://rarethief.com/gta-vi-bulletproof-cars-guide/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-classique-emancipator-stallion-vi",
@@ -541,6 +566,14 @@
       "description": "Classique Emancipator Stallion: نسخة مميزة ذات هوية وموقع خاص في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "المرآب الخشبي غرب أمبروسيا قرب فروغزووتر"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -551,10 +584,6 @@
         {
           "label": "الفئة",
           "value": "مركبات مميزة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         },
         {
           "label": "المجموعة",
@@ -571,10 +600,31 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "standout-vehicle-028",
-      "locationDescription": "افتح موقعها المحدد على خريطة ليونيدا؛ يمكنك حفظه كمكتشف بعد جمع النسخة.",
+      "locationDescription": "المرآب الخشبي غرب أمبروسيا قرب فروغزووتر",
       "sourceDescription": "Set: Ripped & Shredded; '68 Classique Stallion with a unique, eye-catching makeover. Found in a garage near Ambrosia. You need a code to enter the barn.",
       "imageCredit": "Liam",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "protection": {
+        "label": "زجاج وإطارات مقاومة للرصاص",
+        "description": "زجاج وإطارات محمية؛ انتبه لفتحة السقف.",
+        "limits": "ليست حماية شاملة أو حصانة من المتفجرات."
+      },
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "المرآب الخشبي غرب أمبروسيا قرب فروغزووتر",
+        "requirements": "",
+        "retention": "لا جهاز تتبع؛ تحقق من توفر خدمة التسجيل.",
+        "steps": [
+          "ادخل من الباب الجانبي بالرمز 120113."
+        ],
+        "sourceURLs": [
+          "https://rarethief.com/gta-vi-bulletproof-cars-guide/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-lcc-monarch-avarus-vi",
@@ -17025,6 +17075,660 @@
       "imagePublisher": "Rockstar Games / GTA Wiki",
       "imageGame": "صورة خاصة بـGTA VI",
       "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "rare-standout-vehicle-040-vi",
+      "name": "Buckingham Bourbon Windsor",
+      "nameAr": "بوربون ويندسور",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "نسخة دونك لؤلؤية من ويندسور دروب.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "استوديو Sound4Sound"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "سيدان وستيشن"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-040",
+      "image": "assets/catalog/vehicle-wiki-windsor-drop-vi.png",
+      "imageSource": "https://gta.wiki/images/thumb/WindsorDrop-GTAVI-LaunchTrailer.png/300px-WindsorDrop-GTAVI-LaunchTrailer.png?ad3cc",
+      "imageSourcePage": "https://gta.wiki/w/File:WindsorDrop-GTAVI-LaunchTrailer.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-040",
+      "sourceDescription": "Set: Donks; Unique donk built from a Buckingham Windsor Drop, with a pearlescent finish. Found at the Sound4Sound recording studio.",
+      "collectionTags": [],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "استوديو Sound4Sound",
+        "requirements": "ارفع السقف وأغلق النوافذ للاستفادة من الحماية.",
+        "retention": "بلا جهاز تتبع؛ التسجيل عند توفر الخدمة.",
+        "steps": [],
+        "sourceURLs": [
+          "https://rarethief.com/gta-vi-bulletproof-cars-guide/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "استوديو Sound4Sound",
+      "protection": {
+        "label": "زجاج وإطارات مقاومة للرصاص",
+        "description": "تعمل حماية المقصورة مع السقف والنوافذ مغلقة.",
+        "limits": "المحرك والهيكل والمتفجرات تظل نقاط ضعف."
+      }
+    },
+    {
+      "id": "rare-standout-vehicle-068-vi",
+      "name": "Granforma Tsunami Zorrusso",
+      "nameAr": "تسونامي زوروسو",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "زوروسو معدلة للسباقات.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "مرآب قصر جنوب بيكوك إستيتس"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-068",
+      "image": "assets/catalog/vehicle-wiki-zorrusso-vi.png",
+      "imageSource": "https://gta.wiki/images/thumb/Zorrusso-GTAVI-WebsiteBackground-Music03.png/300px-Zorrusso-GTAVI-WebsiteBackground-Music03.png?71b6b",
+      "imageSourcePage": "https://gta.wiki/w/File:Zorrusso-GTAVI-WebsiteBackground-Music03.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-068",
+      "sourceDescription": "Set: Street Racer; One-of-a-kind Granforma Zorrusso modified to racing specifications, found at a luxury residence in Peacock Estates.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "مرآب قصر جنوب بيكوك إستيتس",
+        "requirements": "Key Cloner من مهمة Clonin’ Keys, Makin’ GS في الفصل 3.",
+        "retention": "الفصل 4: بعد Photo/Shoot ومهمة Mamba GT واتصال راندي لإزالة التتبع المتقدم.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-bulletproof-cars/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مرآب قصر جنوب بيكوك إستيتس",
+      "protection": {
+        "label": "إطارات محمية فقط",
+        "description": "الإطارات مقاومة للرصاص؛ الزجاج لا يحمي الراكب.",
+        "limits": "لا تعتبرها سيارة مدرعة للمقصورة."
+      }
+    },
+    {
+      "id": "rare-standout-vehicle-044-vi",
+      "name": "Progen Royal Ruby Emerus",
+      "nameAr": "رويال روبي إيميروس",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "إيميروس بطلاء أحمر خاص.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "مرآب قصر فيسبوتشي، جزر ريالتو"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-044",
+      "image": "assets/catalog/vehicle-wiki-emerus-vi.png",
+      "imageSource": "https://gta.wiki/images/Emerus-GTAVI-AnExtendedLook.png?d800d",
+      "imageSourcePage": "https://gta.wiki/w/File:Emerus-GTAVI-AnExtendedLook.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-044",
+      "sourceDescription": "Set: Ultra-Luxe; Custom Progen Emerus with a unique blood-red design. Found parked at the home of a drug lord on Rialto Islands.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "مرآب قصر فيسبوتشي، جزر ريالتو",
+        "requirements": "",
+        "retention": "التسجيل لدى موسى من الفصل 2؛ هذا شرط الاحتفاظ، وليس إثبات أول ظهور.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-royal-ruby-emerus/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مرآب قصر فيسبوتشي، جزر ريالتو"
+    },
+    {
+      "id": "rare-standout-vehicle-235-vi",
+      "name": "Progen Honeycomb Emerus",
+      "nameAr": "هانيكومب إيميروس",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "إيميروس بتصميم مستوحى من خلايا النحل.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "Dolos Exotic Car Rental، كروس تاون"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-235",
+      "image": "assets/catalog/vehicle-wiki-emerus-vi.png",
+      "imageSource": "https://gta.wiki/images/Emerus-GTAVI-AnExtendedLook.png?d800d",
+      "imageSourcePage": "https://gta.wiki/w/File:Emerus-GTAVI-AnExtendedLook.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-235",
+      "sourceDescription": "Set: Ultra-Luxe; Modified Progen Emerus with a honeycomb design, found at Dolos Exotic Car Rental.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "Dolos Exotic Car Rental، كروس تاون",
+        "requirements": "Key Cloner من الفصل 3؛ السيارة تحمل تتبعاً متقدماً.",
+        "retention": "التسجيل وإزالة التتبع بعد مهام راندي وPhoto/Shoot في الفصل 4.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-honeycomb-emerus/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "Dolos Exotic Car Rental، كروس تاون"
+    },
+    {
+      "id": "rare-standout-vehicle-051-vi",
+      "name": "Progen Purple Drank Emerus",
+      "nameAr": "بيربل درانك إيميروس",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "إيميروس بطلاء لؤلؤي وتعديلات خاصة.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "حاوية زرقاء في Chatfield Storage & Logistics، واكسمان آيلاند"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-051",
+      "image": "assets/catalog/vehicle-wiki-emerus-vi.png",
+      "imageSource": "https://gta.wiki/images/Emerus-GTAVI-AnExtendedLook.png?d800d",
+      "imageSourcePage": "https://gta.wiki/w/File:Emerus-GTAVI-AnExtendedLook.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-051",
+      "sourceDescription": "Set: Ultra-Luxe; Progen Emerus stashed on Waxman Island by some car thieves. Comes with custom mods and a pearlescent finish.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "حاوية زرقاء في Chatfield Storage & Logistics، واكسمان آيلاند",
+        "requirements": "تحقق من الحاوية؛ قد يرتبط ظهورها بمهمة Coquette D10 لراندي.",
+        "retention": "بلا تتبع؛ يمكن تسجيلها لدى موسى من الفصل 2 عند ظهورها.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-purple-drank-emerus/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "حاوية زرقاء في Chatfield Storage & Logistics، واكسمان آيلاند"
+    },
+    {
+      "id": "rare-standout-vehicle-049-vi",
+      "name": "Truffade Andrew Node's Thrax",
+      "nameAr": "ثراكس أندرو نود",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "نسخة ثراكس المملوكة لأندرو نود.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "تجول حر؛ أول فصل غير موثق"
+        },
+        {
+          "label": "الموقع",
+          "value": "مرآب قصر أندرو نود، ستارفيش آيلاند"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-049",
+      "image": "assets/catalog/vehicle-wiki-thrax-vi.png",
+      "imageSource": "https://gta.wiki/images/thumb/Thrax-GTAVI-LaunchTrailer.png/300px-Thrax-GTAVI-LaunchTrailer.png?4ab63",
+      "imageSourcePage": "https://gta.wiki/w/File:Thrax-GTAVI-LaunchTrailer.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-049",
+      "sourceDescription": "Set: Ultra-Luxe; Custom Truffade Thrax belonging to Andrew Node, found at his luxury residence on Starfish Island.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": null,
+        "chapterLabel": "تجول حر؛ أول فصل غير موثق",
+        "location": "مرآب قصر أندرو نود، ستارفيش آيلاند",
+        "requirements": "امسح 10 من 15 علامة No Flusher، ثم زر مخبأ Cantclonethis89.",
+        "retention": "تحقق من خانة التسجيل في تطبيق فحص المركبات قبل نقلها إلى مرآبك.",
+        "steps": [
+          "أكمل اللقاء الجانبي ثم اتجه إلى المرآب.",
+          "استخدم الرمز 8554013."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مرآب قصر أندرو نود، ستارفيش آيلاند"
+    },
+    {
+      "id": "rare-standout-vehicle-215-vi",
+      "name": "Piccia Dragon Gate Furia",
+      "nameAr": "دراغون غيت فيوريا",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "فيوريا خاصة يقودها أحد ضيوف الفندق.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 4"
+        },
+        {
+          "label": "الموقع",
+          "value": "مدخل فندق Y، واشنطن بيتش"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-215",
+      "image": "assets/catalog/vehicle-wiki-furia-vi.png",
+      "imageSource": "https://gta.wiki/images/Furia-GTAVI-AnExtendedLook.png?23ada",
+      "imageSourcePage": "https://gta.wiki/w/File:Furia-GTAVI-AnExtendedLook.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-215",
+      "sourceDescription": "Set: Ultra-Luxe; Unique Piccia Furia with a striking design, owned by a guest at the Y Hotel.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 4,
+        "chapterLabel": "الفصل 4",
+        "location": "مدخل فندق Y، واشنطن بيتش",
+        "requirements": "راقب وصول ضيف الفندق خلال الفصل 4؛ توقيت ظهوره متغير.",
+        "retention": "التقطها أثناء فرصة الظهور؛ لا تؤجل البحث إلى ما بعد القصة.",
+        "steps": [],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+        ],
+        "missable": true,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مدخل فندق Y، واشنطن بيتش"
+    },
+    {
+      "id": "rare-standout-vehicle-248-vi",
+      "name": "Pegassi Dante's Vitello",
+      "nameAr": "فيتيلو دانتي",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع صفحة الطراز",
+      "game": "VI",
+      "confirmed": true,
+      "description": "فيتيلو بطلاء مخصص.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "مرآب قصر دانتي فريش، ستارفيش آيلاند"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثق بصورة"
+        },
+        {
+          "label": "المصدر",
+          "value": "معرض GTA Wiki"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-248",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "image": "assets/catalog-confirmed/confirmed-vitello-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/UnnamedPegassiSportsCar-GTAVI-Trailer2-1.png/300px-UnnamedPegassiSportsCar-GTAVI-Trailer2-1.png?5f09d",
+      "imageSourcePage": "https://gta.wiki/w/File:UnnamedPegassiSportsCar-GTAVI-Trailer2-1.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-248",
+      "sourceDescription": "Set: Ultra-Luxe; Unique Pegassi Vitello with a custom finish, discovered at Dante Fresh's mansion on Starfish Island.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "مرآب قصر دانتي فريش، ستارفيش آيلاند",
+        "requirements": "Key Cloner من مهمة Clonin’ Keys, Makin’ GS في الفصل 3.",
+        "retention": "إزالة التتبع المتقدم والتسجيل بعد مهام راندي وPhoto/Shoot في الفصل 4.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-dantes-vitello/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مرآب قصر دانتي فريش، ستارفيش آيلاند"
+    },
+    {
+      "id": "rare-standout-vehicle-224-vi",
+      "name": "Grotti Dolce Vita RSX",
+      "nameAr": "دولتشي فيتا RSX",
+      "category": "مركبات مميزة",
+      "manufacturer": "راجع مصدر الويكي",
+      "game": "VI",
+      "description": "نسخة إيطالية التصميم من إيتالي RSX.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "مرآب فيلا في جزر ريالتو / فيسبوتشي"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رياضية وسوبركار"
+        },
+        {
+          "label": "حالة الظهور",
+          "value": "موثّق بالصور"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "هذه الصفحة تخص النسخة المسماة في GTA VI؛ لا تنقل إليها مواقع GTA V أو Online.",
+      "gtaVI": "راجع دليل الجمع أدناه للموقع وشروط الوصول والاحتفاظ؛ الفصل غير المثبت مذكور بوضوح.",
+      "status": "GTA VI · نسخة مميزة موثقة في أدلة اللاعبين",
+      "source": "https://www.gtabase.com/gta-6/map/?location=standout-vehicle-224",
+      "image": "assets/catalog/vehicle-wiki-itali-rsx-vi.png",
+      "imageSource": "https://gta.wiki/images/thumb/ItaliRSX-GTAVI-LaunchTrailer.png/300px-ItaliRSX-GTAVI-LaunchTrailer.png?aa769",
+      "imageSourcePage": "https://gta.wiki/w/File:ItaliRSX-GTAVI-LaunchTrailer.png",
+      "imagePublisher": "GTA Wiki / Rockstar Games",
+      "imageGame": "صورة الطراز الأساسي؛ لا تعرض بالضرورة طلاء النسخة الخاصة",
+      "gallerySource": "https://gta.wiki/w/Vehicles_in_GTA_VI",
+      "confirmed": true,
+      "checkedAt": "2026-12-27",
+      "confirmationSource": "https://www.gtabase.com/gta-6/map/",
+      "rare": true,
+      "rarityReason": "نسخة مسماة ضمن المركبات المميزة؛ لا يعني الوسام نسبة ظهور مقاسة.",
+      "mapLocationId": "standout-vehicle-224",
+      "sourceDescription": "Set: Ultra-Luxe; Custom modded Grotti Itali RSX with a distinctly Italian design, found at a luxury villa on Rialto Islands.",
+      "collectionTags": [
+        "exotic"
+      ],
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للطراز الأساسي، وليست توثيقاً لطلاء النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "مرآب فيلا في جزر ريالتو / فيسبوتشي",
+        "requirements": "Key Cloner من مهمة Clonin’ Keys, Makin’ GS في الفصل 3.",
+        "retention": "تتبع قياسي؛ التسجيل لدى Pay ‘n’ Spray بعد فتح الخدمة في الفصل 3.",
+        "steps": [],
+        "sourceURLs": [
+          "https://alcasthq.com/gta-6-status-rsx/"
+        ],
+        "missable": false,
+        "note": "وسام نادر يميز النسخة الخاصة؛ لا يمثل ترتيباً رسمياً للندرة."
+      },
+      "locationDescription": "مرآب فيلا في جزر ريالتو / فيسبوتشي"
     }
   ],
   "weapons": [
@@ -17041,6 +17745,14 @@
       "description": "Assassin Nipper .38: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "حطام القارب جنوب شرق بيرميت كيز"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -17051,10 +17763,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -17067,10 +17775,26 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "weapon-spawn-002",
-      "locationDescription": "داخل فتحة سطح حطام سفينة التجسس عند جنوب شرقي جزر بيرميت.",
+      "locationDescription": "حطام القارب جنوب شرق بيرميت كيز",
       "sourceDescription": "Silenced pistol. In the deck hatch of the Derelict Spy Vessel shipwreck, at the southern tip of the south-east island of Permit Keys (Leonida Keys).",
       "imageCredit": "Aitor AS",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "حطام القارب جنوب شرق بيرميت كيز",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "افتح الفتحة الخشبية على سطح القارب."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-smuggler-gorse-425-vi",
@@ -17085,6 +17809,14 @@
       "description": "Smuggler Gorse 425: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "جزيرة بيرميت كيز قرب قارب مهجور"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -17095,10 +17827,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -17111,10 +17839,26 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "weapon-spawn-003",
-      "locationDescription": "بجوار قارب تهريب محطم.",
+      "locationDescription": "جزيرة بيرميت كيز قرب قارب مهجور",
       "sourceDescription": "Next to a wrecked smuggler's boat",
       "imageCredit": "Lonesurvivor117",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "جزيرة بيرميت كيز قرب قارب مهجور",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "فتش بجانب القارب المحطم."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-marabunta-grande-hobo-vi",
@@ -17129,6 +17873,14 @@
       "description": "Marabunta Grande Hobo: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "المخزن جنوب هاملت بجوار الطريق"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -17139,10 +17891,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -17155,10 +17903,27 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "weapon-spawn-006",
-      "locationDescription": "داخل المستودع خلف متجر الرهونات.",
+      "locationDescription": "المخزن جنوب هاملت بجوار الطريق",
       "sourceDescription": "Inside the warehouse behind pawn shop",
       "imageCredit": "rubenauer89",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "المخزن جنوب هاملت بجوار الطريق",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "التقط السلاح أثناء اللقاء العشوائي قبل مغادرة المكان."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/",
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": true,
+        "note": ""
+      }
     },
     {
       "id": "rare-unpacked-comshot-12-vi",
@@ -17349,6 +18114,14 @@
       "description": "Crabshack VF5: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "مركز أبحاث بيليكان فالي، بيت القوارب"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -17359,10 +18132,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -17375,10 +18144,26 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "weapon-spawn-024",
-      "locationDescription": "داخل كوخ مغلق بلوحة أرقام في موقع الأبحاث المهجور بمستنقع بيليكان فالي.",
+      "locationDescription": "مركز أبحاث بيليكان فالي، بيت القوارب",
       "sourceDescription": "In the keypad-locked shack at the abandoned research outpost in the Pelican Valley swamp, with $8,000 in marked bills.; Door code: 0212",
       "imageCredit": "Royal Schlitt",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "مركز أبحاث بيليكان فالي، بيت القوارب",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "أكمل لغز المركز ثم فتش بيت القوارب."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-swamp-bait-akulus-vi",
@@ -17393,6 +18178,14 @@
       "description": "Swamp Bait Akulus: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "كوخ المستنقع جنوب غرب هاملت"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -17403,10 +18196,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -17419,10 +18208,26 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "weapon-spawn-025",
-      "locationDescription": "على أرضية كوخ محطم وسط مستنقع بيليكان فالي.",
+      "locationDescription": "كوخ المستنقع جنوب غرب هاملت",
       "sourceDescription": "Revolver. On the floor of a wrecked cabin in the middle of the Pelican Valley swamp.",
       "imageCredit": "Jandesse Toscano",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "كوخ المستنقع جنوب غرب هاملت",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "فتش أرضية الكوخ المطل على الماء."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/"
+        ],
+        "missable": false,
+        "note": ""
+      }
     },
     {
       "id": "rare-conspiracist-type-9-smg-vi",
@@ -18053,6 +18858,14 @@
       "description": "Donnie's H&L .38: نسخة فريدة تحمل اسماً مميزاً في GTA VI. علامة «نادر» تميّز النسخة الخاصة عن الطراز العادي، ولا تعني نسبة ظهور رقمية محددة.",
       "facts": [
         {
+          "label": "فصل الوصول",
+          "value": "الفصل 1"
+        },
+        {
+          "label": "الموقع",
+          "value": "Don Gone"
+        },
+        {
           "label": "اللعبة",
           "value": "GTA VI"
         },
@@ -18063,10 +18876,6 @@
         {
           "label": "الفئة",
           "value": "أسلحة فريدة"
-        },
-        {
-          "label": "الموقع",
-          "value": "محدد في الخريطة التفاعلية"
         }
       ],
       "gtaV": "هذا الإدخال يخص النسخة المميزة في GTA VI؛ تشابه الطراز مع جزء سابق لا يثبت تطابق الإحصاءات.",
@@ -18079,10 +18888,27 @@
       "imagePublisher": "Rockstar Games / GTABase contributors",
       "imageGame": "صورة موقع النسخة المميزة في GTA VI",
       "mapLocationId": "unique-weapon-039",
-      "locationDescription": "افتح موقعها المحدد على خريطة ليونيدا؛ يمكنك حفظه كمكتشف بعد جمع النسخة.",
+      "locationDescription": "Don Gone",
       "sourceDescription": "Missable: only available while you head to Donnie's trailer.",
       "imageCredit": "repaet",
-      "checkedAt": "2026-11-30"
+      "checkedAt": "2026-12-27",
+      "featured": true,
+      "acquisition": {
+        "chapter": 1,
+        "chapterLabel": "الفصل 1",
+        "location": "Don Gone",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "افتح صندوق سيارة دوني قبل تدميرها."
+        ],
+        "sourceURLs": [
+          "https://games.gg/grand-theft-auto-vi/guides/all-legendary-weapons-locations-in-gta-6/",
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": true,
+        "note": ""
+      }
     },
     {
       "id": "baseball-bat-vi",
@@ -21304,6 +22130,482 @@
       "imageSource": "https://cdn.msk-scripts.de/weapons/weapon_bat.png?v=2",
       "imageSourcePage": "https://www.msk-scripts.de/en/tools/images/weapons/weapon_bat",
       "game": "V"
+    },
+    {
+      "id": "rare-gils-kalinga-50-vi",
+      "name": "Gil’s Kalinga .50",
+      "nameAr": "كالينغا جيل ‎.50",
+      "category": "مسدسات",
+      "manufacturer": "Fairview",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "Safe Word"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "مسدسات"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-fairview-kalinga-50-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/KALINGA.50-GTAVI.png/300px-KALINGA.50-GTAVI.png?75af5",
+      "imageSourcePage": "https://gta.wiki/w/File:KALINGA.50-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "Safe Word",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "تدريب الخزنة؛ أنجزه قبل بدء The Cartel Heist."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": true,
+        "note": ""
+      },
+      "locationDescription": "Safe Word"
+    },
+    {
+      "id": "rare-montys-1922-vi",
+      "name": "Monty’s 1922",
+      "nameAr": "مسدس مونتي 1922",
+      "category": "مسدسات",
+      "manufacturer": "Duke",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 3"
+        },
+        {
+          "label": "الموقع",
+          "value": "The Missing Link"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "مسدسات"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-duke-1922-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/1922-GTAVI.png/300px-1922-GTAVI.png?75af5",
+      "imageSourcePage": "https://gta.wiki/w/File:1922-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 3,
+        "chapterLabel": "الفصل 3",
+        "location": "The Missing Link",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "الغرفة التي تواجه فيها مونتي؛ التقطه أثناء المهمة."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": true,
+        "note": "قد توجد فرصة لاحقة قرب المسبح إذا قُتل مونتي؛ الالتقاط أثناء المهمة هو المسار المباشر."
+      },
+      "locationDescription": "The Missing Link"
+    },
+    {
+      "id": "rare-dwnplys-k17-vi",
+      "name": "DWNPLY’s K17",
+      "nameAr": "مسدس DWNPLY K17",
+      "category": "مسدسات",
+      "manufacturer": "Klose",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 4"
+        },
+        {
+          "label": "الموقع",
+          "value": "Headliners"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "مسدسات"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/k17-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/K17-GTAVI.png/300px-K17-GTAVI.png?75af5",
+      "imageSourcePage": "https://gta.wiki/w/File:K17-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 4,
+        "chapterLabel": "الفصل 4",
+        "location": "Headliners",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "اختر البقاء في النادي، ثم فتش الغرفة الخلفية."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": true,
+        "note": ""
+      },
+      "locationDescription": "Headliners"
+    },
+    {
+      "id": "rare-roxys-w10-vi",
+      "name": "Roxy’s W-10",
+      "nameAr": "رشاش روكسي W-10",
+      "category": "رشاشات خفيفة",
+      "manufacturer": "Wortham",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 4"
+        },
+        {
+          "label": "الموقع",
+          "value": "Photo/Shoot"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رشاشات خفيفة"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-wortham-w-10-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/W10-GTAVI.png/300px-W10-GTAVI.png?51090",
+      "imageSourcePage": "https://gta.wiki/w/File:W10-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 4,
+        "chapterLabel": "الفصل 4",
+        "location": "Photo/Shoot",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "مكافأة تلقائية بعد إتمام المهمة."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": false,
+        "note": ""
+      },
+      "locationDescription": "Photo/Shoot"
+    },
+    {
+      "id": "rare-bae-luxes-w10-vi",
+      "name": "Bae-Luxe’s W-10",
+      "nameAr": "رشاش باي لوكس W-10",
+      "category": "رشاشات خفيفة",
+      "manufacturer": "Wortham",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 4"
+        },
+        {
+          "label": "الموقع",
+          "value": "Photo/Shoot"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "رشاشات خفيفة"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-wortham-w-10-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/W10-GTAVI.png/300px-W10-GTAVI.png?51090",
+      "imageSourcePage": "https://gta.wiki/w/File:W10-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 4,
+        "chapterLabel": "الفصل 4",
+        "location": "Photo/Shoot",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "مكافأة تلقائية بعد إتمام المهمة."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": false,
+        "note": ""
+      },
+      "locationDescription": "Photo/Shoot"
+    },
+    {
+      "id": "rare-rauls-1922-vi",
+      "name": "Raul’s 1922",
+      "nameAr": "مسدس راؤول 1922",
+      "category": "مسدسات",
+      "manufacturer": "Duke",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "الفصل 5"
+        },
+        {
+          "label": "الموقع",
+          "value": "Operation Savage Glory"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "مسدسات"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-duke-1922-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/1922-GTAVI.png/300px-1922-GTAVI.png?75af5",
+      "imageSourcePage": "https://gta.wiki/w/File:1922-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": 5,
+        "chapterLabel": "الفصل 5",
+        "location": "Operation Savage Glory",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "بعد المهمة: الغرفة العلوية في مقر التخطيط، ستوك يارد."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": false,
+        "note": ""
+      },
+      "locationDescription": "Operation Savage Glory"
+    },
+    {
+      "id": "rare-brians-1922-vi",
+      "name": "Brian’s 1922",
+      "nameAr": "مسدس برايان 1922",
+      "category": "مسدسات",
+      "manufacturer": "Duke",
+      "game": "VI",
+      "confirmed": true,
+      "description": "نسخة خاصة لهواة جمع الأسلحة؛ افتح دليل الجمع لمعرفة الفصل والمهمة وطريقة الحصول عليها.",
+      "facts": [
+        {
+          "label": "فصل الوصول",
+          "value": "بعد إنهاء القصة"
+        },
+        {
+          "label": "الموقع",
+          "value": "بعد القصة"
+        },
+        {
+          "label": "اللعبة",
+          "value": "GTA VI"
+        },
+        {
+          "label": "الفئة",
+          "value": "مسدسات"
+        },
+        {
+          "label": "التوثيق",
+          "value": "صورة GTA VI"
+        },
+        {
+          "label": "آخر مراجعة",
+          "value": "30 نوفمبر 2026"
+        }
+      ],
+      "gtaV": "الموقع والمهمة هنا يخصان GTA VI فقط.",
+      "gtaVI": "الفصل والمهمة وطريقة الجمع موضحة أدناه؛ انتبه إلى الفرص القابلة للفوات.",
+      "status": "GTA VI · نسخة خاصة موثقة في دليل المهام",
+      "source": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "confirmationSource": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+      "image": "assets/catalog-confirmed/confirmed-duke-1922-vi.webp",
+      "imageSource": "https://gta.wiki/images/thumb/1922-GTAVI.png/300px-1922-GTAVI.png?75af5",
+      "imageSourcePage": "https://gta.wiki/w/File:1922-GTAVI.png",
+      "imagePublisher": "Rockstar Games / GTA Wiki",
+      "imageGame": "صورة السلاح الأساسي؛ لا تعرض بالضرورة تصميم النسخة الخاصة",
+      "checkedAt": "2026-12-27",
+      "rare": true,
+      "rarityReason": "نسخة مسماة مرتبطة بتقدم القصة أو مكافآتها، وليست نسبة ندرة رسمية.",
+      "imageRole": "base-model-reference",
+      "imageCaption": "صورة مرجعية للسلاح الأساسي، وليست توثيقاً لزخرفة النسخة النادرة.",
+      "featured": true,
+      "acquisition": {
+        "chapter": "postgame",
+        "chapterLabel": "بعد إنهاء القصة",
+        "location": "بعد القصة",
+        "requirements": "",
+        "retention": "",
+        "steps": [
+          "عد إلى مرآب Phoenix في Unwanted Attention؛ على مكتب الغرفة الخلفية."
+        ],
+        "sourceURLs": [
+          "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        ],
+        "missable": false,
+        "note": ""
+      },
+      "locationDescription": "بعد القصة"
     }
   ],
   "checkedAt": "2026-11-30",
