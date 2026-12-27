@@ -108,3 +108,24 @@ test('publisher leak publishes to article, leaks and video library with its own 
  const state=await read(root,'automation-state');assert.equal(state.daily['2026-11-06'].leaks,1);assert.equal(state.daily['2026-11-06'].news,undefined);
  const repeat=await runAutomation({...args,fetchImpl:()=>{throw Error('must not fetch after cap')}});assert.equal(repeat.status,'daily-limit-reached');
 });
+
+test('a large Arabic archive cannot overflow writer or visual-review context',async t=>{
+ const root=await setup(t),cfg=await read(root,'automation');
+ Object.assign(cfg,{aiProvider:'groq',groqTextModel:'test',groqVisionModel:'test',aiMinIntervalMs:0,categories:['news'],discoveryMode:'publishers',publishers:[{name:'Publisher',endpoints:['https://www.rockstargames.com/feed']}],sourcePages:[]});
+ await fs.writeFile(root+'/data/automation.json',JSON.stringify(cfg));
+ await fs.writeFile(root+'/data/posts.json',JSON.stringify(Array.from({length:1000},(_,i)=>({id:'archived-'+i,title:'أخبار مختلفة وتفاصيل جديدة في عالم اللعبة رقم '+i}))));
+ const f=fixture([{...base,category:'news'}]);let calls=0;
+ const fetchImpl=async(u,o)=>{
+  if(u.endsWith('/feed'))return new Response(`<item><title>GTA VI new announcement</title><link>${url}</link></item>`);
+  if(u.startsWith('https://api.groq.com/')){
+   calls++;const b=JSON.parse(o.body),prompt=b.messages[0].content[0].text;
+   assert.ok(prompt.length<12000,`Unbounded context: ${prompt.length} characters`);
+   const parts=b.messages[0].content.map(x=>x.type==='text'?{text:x.text}:{inlineData:{mimeType:'image/jpeg',data:'aGVsbG8='}});
+   const r=await f.fetchImpl('https://generativelanguage.googleapis.com/mock',{body:JSON.stringify({contents:[{parts}]})});
+   const j=await r.json();return json({choices:[{finish_reason:'stop',message:{content:j.candidates[0].content.parts[0].text}}]});
+  }
+  return f.fetchImpl(u,o);
+ };
+ const r=await runAutomation({root,env:{AUTOMATION_ENABLED:'true',GROQ_API_KEY:'mock'},fetchImpl,now});
+ assert.equal(r.status,'draft-created',JSON.stringify(r));assert.equal(calls,2);
+});

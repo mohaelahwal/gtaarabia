@@ -30,7 +30,7 @@
   "discoveryPages": [],
   "maxSources": 10,
   "maxCharactersPerSource": 4000,
-  "notes": "Twelve publisher feeds with page fallbacks; only fresh GTA VI stories. Skip known sources before pool limits. 2 news + 1 unconfirmed leak per Qatar day; shared 10 AI-request budget, visual/evidence review, video-first presentation. Diagnostics distinguish unavailable sources, duplicates and held stories. Add trusted publisher endpoints and their exact media hosts to expand coverage.",
+  "notes": "Twelve publisher feeds with page fallbacks; only fresh GTA VI stories. Skip known sources before pool limits. 2 news + 1 unconfirmed leak per Qatar day; shared 10 AI-request budget, visual/evidence review, video-first presentation. Diagnostics distinguish unavailable sources, duplicates and held stories. Add trusted publisher endpoints and their exact media hosts to expand coverage. Archive context is bounded to related records; technical failures are surfaced by the workflow health check. Six AI requests reserved for news and four for leaks.",
   "textModel": "gemini-3.8-flash",
   "maxAgeHours": 72,
   "maxCandidates": 96,
@@ -195,5 +195,9 @@
   "aiMaxOutputTokens": 800,
   "maxPerPublisher": 12,
   "leakDiscoveryMode": "publishers",
-  "maxDraftAttempts": 5
+  "maxDraftAttempts": 5,
+  "maxAIRequestsPerSection": {
+    "news": 6,
+    "leaks": 4
+  }
 }

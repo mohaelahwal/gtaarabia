@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {budgetedFetch} from './gemini-budget.mjs';
 // Keep the existing validation pipeline; adapt provider responses to its schema.
-export function modelFetch({root,cfg,env,fetchImpl=fetch,sleep=ms=>new Promise(r=>setTimeout(r,ms)),clock=Date.now}){
+export function modelFetch({root,cfg,env,fetchImpl=fetch,sleep=ms=>new Promise(r=>setTimeout(r,ms)),clock=Date.now,kind='news'}){
  const provider=env.AI_PROVIDER||cfg.aiProvider||'gemini';
  if(provider==='gemini')return budgetedFetch({root,cfg,fetchImpl,key:env.GEMINI_API_KEY,sleep});
  if(provider!=='groq')throw Error('Unsupported AI_PROVIDER');
@@ -23,9 +23,10 @@ export function modelFetch({root,cfg,env,fetchImpl=fetch,sleep=ms=>new Promise(r
   for(let attempt=0;attempt<3;attempt++){
    let state={calls:0,lastCall:0};try{state=JSON.parse(await fs.readFile(file,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
    if(state.blocked)throw Error('AI requests paused after an account/quota error. See ai-requests.jsonl.');
+   if((state.sections?.[kind]||0)>=(cfg.maxAIRequestsPerSection?.[kind]??Infinity))throw Error('AI request budget exhausted for '+kind+'; remaining items deferred.');
    if(state.calls>=(cfg.maxAIRequestsPerRun||10))throw Error('AI request budget exhausted; remaining items deferred.');
    const wait=Math.max(0,(cfg.aiMinIntervalMs??65000)-(clock()-state.lastCall));if(wait)await sleep(wait);
-   state.calls++;state.lastCall=clock();await fs.writeFile(file,JSON.stringify(state));
+   state.calls++;state.sections={...state.sections,[kind]:(state.sections?.[kind]||0)+1};state.lastCall=clock();await fs.writeFile(file,JSON.stringify(state));
    console.log(`Groq request ${state.calls}: ${hasImage?'image review':'Arabic text/review'}, attempt ${attempt+1}`);
    let response,errorText,status=0;
    const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),cfg.aiTimeoutMs||45000);

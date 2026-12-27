@@ -1,5 +1,16 @@
 name: Daily Arabic content
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-content.yml'
+      - 'scripts/update-content.mjs'
+      - 'scripts/update-leaks.mjs'
+      - 'scripts/ai-provider.mjs'
+      - 'scripts/automation-inventory.mjs'
+      - 'scripts/discover-publishers.mjs'
+      - 'scripts/publisher-discovery.mjs'
+      - 'data/automation.json'
   schedule:
     # Qatar is UTC+3 year round. GitHub may start scheduled jobs late.
     - cron: '0 4 * * *'
@@ -34,7 +45,7 @@ jobs:
       GROQ_TEXT_MODEL: ${{ vars.GROQ_TEXT_MODEL }}
       GROQ_VISION_MODEL: ${{ vars.GROQ_VISION_MODEL }}
       DISCOVERY_ONLY: ${{ inputs.mode == 'discovery' && 'true' || 'false' }}
-      AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish') && 'true' || 'false' }}
+      AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH == 'true' && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.mode == 'publish') && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,7 +94,11 @@ jobs:
           git commit -m 'Publish verified Arabic content updates'
           git push
           echo 'publish=true' >> "$GITHUB_OUTPUT"
+      - name: Check updater health
+        if: ${{ always() && inputs.mode != 'connection' && inputs.mode != 'discovery' }}
+        run: node scripts/check-updater-health.mjs
+
   publish:
     needs: generate
-    if: needs.generate.outputs.publish == 'true'
+    if: ${{ !cancelled() && needs.generate.outputs.publish == 'true' }}
     uses: ./.github/workflows/pages.yml
