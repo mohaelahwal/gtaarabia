@@ -1,5 +1,39 @@
 [
   {
+    "id": "935507514673351082",
+    "articleId": "2026-12-27-gta6-unused-vehicle-names-report",
+    "title": "أسماء سيارات غير مستخدمة في ملفات GTA VI: ماذا نعرف؟",
+    "description": "تقرير عن قائمة كبيرة من أسماء المركبات داخل الملفات؛ وجود الاسم لا يعني أن السيارة قابلة للقيادة أو أنها قادمة في تحديث.",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "status": "تقرير غير مؤكد",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/editorial/2026-12-27/cut-vehicles.webp"
+      }
+    ],
+    "videoId": null,
+    "videoFile": null,
+    "mediaCaption": "صورة توضيحية من تغطية اللعبة؛ لا تؤكد وجود المركبات المذكورة في التقرير."
+  },
+  {
+    "id": "217974523194044137",
+    "articleId": "2026-12-27-gta6-hidden-vignette-setting",
+    "title": "خيار مخفي لتخفيف تعتيم أطراف الشاشة في GTA VI",
+    "description": "تقرير جديد يرصد خياراً لتخفيف تأثير تعتيم أطراف الصورة، لكنه غير ظاهر في الإعدادات ولا يوجد موعد معلن لتفعيله.",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "status": "تقرير غير مؤكد",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/editorial/2026-12-27/vignette.webp"
+      }
+    ],
+    "videoId": null,
+    "videoFile": null,
+    "mediaCaption": "لقطة توضيحية من تغطية روكستار إنتل؛ ليست صورة لخيار متاح في القائمة."
+  },
+  {
     "id": "564660424856060479",
     "articleId": "2026-11-17-gta6-online-rumors-2027-launch",
     "title": "شائعة: إطلاق GTA 6 أونلاين قد يتم في 2027",

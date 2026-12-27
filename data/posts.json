@@ -1,5 +1,134 @@
 [
   {
+    "title": "خيار مخفي لتخفيف تعتيم أطراف الشاشة في GTA VI",
+    "excerpt": "تقرير جديد يرصد خياراً لتخفيف تأثير تعتيم أطراف الصورة، لكنه غير ظاهر في الإعدادات ولا يوجد موعد معلن لتفعيله.",
+    "status": "تقرير استخراج ملفات · غير مؤكد",
+    "image": "assets/editorial/2026-12-27/vignette.webp",
+    "imageCaption": "لقطة توضيحية من تغطية روكستار إنتل؛ ليست صورة لخيار متاح في القائمة.",
+    "body": [
+      "ذكر موقع روكستار إنتل في تقرير بتاريخ ٢٦ ديسمبر أن مستخرج البيانات تيز تو عثر على خيار داخل ملفات GTA VI لتخفيف تعتيم أطراف الشاشة. ويصف التقرير خياراً مخفياً، وليس ميزة متاحة حالياً في قائمة الإعدادات.",
+      "التأثير المقصود يجعل حواف الصورة أغمق من مركزها. وبحسب التغطية، يتضمن الخيار وصفاً يشير إلى تليين هذا التأثير، مع احتمال إمكان تفعيله من جهة الخادم. يظل ذلك استنتاجاً من الملفات والتقرير، وليس موعد إطلاق مؤكداً.",
+      "لا يتضمن التقرير إعلاناً رسمياً يحدد متى سيظهر الخيار للاعبين. لذلك لا ينبغي التعامل مع الاكتشاف على أنه تحديث صدر بالفعل، أو اتباع خطوات تدّعي فتح إعداد غير موجود في القائمة المعتادة."
+    ],
+    "id": "2026-12-27-gta6-hidden-vignette-setting",
+    "publisher": "GTA Arabia",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "updatedAt": "2026-12-27T11:35:52Z",
+    "sourcePublishedAt": "Sat, 26 Dec 2026 12:42:04 +0000",
+    "category": "أخبار",
+    "sources": [
+      {
+        "title": "روكستار إنتل · التقرير الأصلي",
+        "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/"
+      }
+    ],
+    "source": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+    "sourceUrls": [
+      "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/"
+    ],
+    "videoId": null,
+    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
+  },
+  {
+    "title": "علامة «سيكس إم»: ما الذي تعنيه لأونلاين GTA VI؟",
+    "excerpt": "تسجيلات تجارية باسم سيكس إم تفتح باب التكهنات حول الرول بلاي، لكن الاسم وحده لا يؤكد منصة جديدة أو موعد إطلاق.",
+    "status": "تقرير وتحليل",
+    "image": "assets/editorial/2026-12-27/sixm.webp",
+    "imageCaption": "صورة توضيحية مرتبطة بتغطية GTA VI؛ ليست واجهة لمنصة سيكس إم.",
+    "body": [
+      "نقل روكستار إنتل أن تيك تو تقدمت بطلبات لتسجيل اسم سيكس إم في بريطانيا والولايات المتحدة خلال ديسمبر. وبحسب التقرير، يتناول الوصف الأمريكي برمجيات تعديل الألعاب الجماعية واستضافة الخوادم ومشاركة محتوى المستخدمين.",
+      "أثار الاسم المقارنات مع فايف إم ومنصات الرول بلاي، خصوصاً بعد استحواذ روكستار على فريق سي إف إكس. لكن هذه الصلة تبقى تفسيراً محتملاً؛ فقد يكون الهدف أيضاً حماية العلامة من استخدامها في مشروعات غير رسمية.",
+      "التسجيل التجاري لا يؤكد بمفرده إطلاق أونلاين GTA VI أو مشغّل رول بلاي رسمي. ولا يحدد التقرير موعداً للعب الجماعي أو قائمة مزايا نهائية، لذا نفصل هنا بين خبر طلب التسجيل والتوقعات المبنية عليه."
+    ],
+    "id": "2026-12-27-gta6-sixm-trademark-report",
+    "publisher": "GTA Arabia",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "updatedAt": "2026-12-27T11:35:52Z",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 23:23:32 +0000",
+    "category": "أخبار",
+    "sources": [
+      {
+        "title": "روكستار إنتل · التقرير الأصلي",
+        "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/"
+      }
+    ],
+    "source": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+    "sourceUrls": [
+      "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/"
+    ],
+    "videoId": null,
+    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
+  },
+  {
+    "title": "أسماء سيارات غير مستخدمة في ملفات GTA VI: ماذا نعرف؟",
+    "excerpt": "تقرير عن قائمة كبيرة من أسماء المركبات داخل الملفات؛ وجود الاسم لا يعني أن السيارة قابلة للقيادة أو أنها قادمة في تحديث.",
+    "status": "تقرير استخراج ملفات · غير مؤكد",
+    "image": "assets/editorial/2026-12-27/cut-vehicles.webp",
+    "imageCaption": "صورة توضيحية من تغطية اللعبة؛ لا تؤكد وجود المركبات المذكورة في التقرير.",
+    "body": [
+      "نشر روكستار إنتل تقريراً ينسب إلى مستخرج البيانات وايلدبريك العثور على قائمة تضم أسماء مركبات غير مستخدمة في GTA VI. وتشمل القائمة أسماء من ألعاب سابقة وأسماء نماذج تجريبية، من دون أن يثبت التقرير إمكان الوصول إليها داخل العالم.",
+      "وجود اسم في ملف لا يكفي لاعتبار المركبة محتوى مؤكداً أو قابلاً للفتح. ويطرح التقرير احتمال ارتباط بعض الأسماء بأعمال تطوير قديمة أو بمحتوى آخر، بدلاً من كونها وعداً بإضافات مستقبلية.",
+      "لهذا نعرض الاكتشاف كتقرير غير مؤكد، ولا نضيف هذه الأسماء إلى قائمة السيارات المؤكدة أو نختلق مواقع للحصول عليها. كذلك لا توجد في هذا الاكتشاف وحده خريطة طريق معلنة لتحديث السيارات أو إطلاق أونلاين."
+    ],
+    "id": "2026-12-27-gta6-unused-vehicle-names-report",
+    "publisher": "GTA Arabia",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "updatedAt": "2026-12-27T11:35:52Z",
+    "sourcePublishedAt": "Thu, 24 Dec 2026 13:10:58 +0000",
+    "category": "أخبار",
+    "sources": [
+      {
+        "title": "روكستار إنتل · التقرير الأصلي",
+        "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/"
+      }
+    ],
+    "source": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
+    "sourceUrls": [
+      "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/"
+    ],
+    "videoId": null,
+    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
+  },
+  {
+    "title": "لماذا تعيد GTA VI التجول إلى ما قبل المهمة الأخيرة؟",
+    "excerpt": "قراءة لمقابلة روب نيلسون حول قرار تصميم نهاية القصة، مع فيديو تحليلي مرتبط وتحذير واضح من الحرق.",
+    "status": "مقابلة مطوّر · يتضمن حرقاً",
+    "image": "assets/videos/MXlJbYCWv6I.jpg",
+    "imageCaption": "الصورة المصغرة للفيديو التحليلي من قناة تيجيجي.",
+    "body": [
+      "تحذير: يتناول هذا التقرير بنية النهاية وقد يكشف طريقة استمرار اللعب بعد القصة. في مقابلة نشرتها في جي سي يوم ٢٢ ديسمبر، شرح روب نيلسون سبب اختيار حالة تجول تعود إلى ما قبل المهمة الأخيرة بدلاً من عالم يستمر بعد كل نهاية محتملة.",
+      "أوضح نيلسون أن الفريق درس استمرار الشخصيات بعد الأحداث، لكن اختلاف مصائرها وقراراتها كان سيخلق حالات كثيرة للعالم يجب دعمها. كما أن استمرار حياتها الإجرامية بعد إغلاق قصتها لم يكن منسجماً مع الاتجاه السردي الذي اختاره الفريق.",
+      "أرفقنا قراءة تيجيجي للمقابلة لمن يريد مناقشة القرار بتفصيل أكبر. الفيديو تحليل مستقل للتصريحات وليس إعلاناً عن فصل إضافي؛ ويُنصح بتأجيل مشاهدته إذا كنت تفضّل اكتشاف نهاية جيسون ولوسيا بنفسك."
+    ],
+    "id": "2026-12-27-gta6-ending-free-roam-explained",
+    "publisher": "GTA Arabia",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T11:35:52Z",
+    "updatedAt": "2026-12-27T11:35:52Z",
+    "sourcePublishedAt": "2026-12-22",
+    "category": "أخبار",
+    "sources": [
+      {
+        "title": "VGC · مقابلة روب نيلسون",
+        "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+      },
+      {
+        "title": "تيجيجي · تحليل المقابلة",
+        "url": "https://www.youtube.com/watch?v=MXlJbYCWv6I"
+      }
+    ],
+    "source": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+    "sourceUrls": [
+      "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "https://www.youtube.com/watch?v=MXlJbYCWv6I"
+    ],
+    "videoId": "MXlJbYCWv6I",
+    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
+  },
+  {
     "image": "assets/discovered/bd2fdb992b9a7b74a3f96684.jpg",
     "imageCaption": "صورة توضيحية مرتبطة بالتقرير · الحقوق لأصحابها",
     "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets",
