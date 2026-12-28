@@ -44,25 +44,34 @@
     "678df58026deb211442ce2d18e18d27b025f87f932d4d7cefac48ad57f21fbca",
     "8967f4ef0b7cee0f6c755fe5c8cda5b9db0af7bf2cb23f89ff0b56c458f7b12c",
     "90e26f6df2bb0f3848e7d72d3703e8fb883a4ff88d2e6d730c978a5aff921808",
-    "a36315a8825d04da90b6614a73ff56954f3f23f1529c538398f9fec448a15976"
+    "a36315a8825d04da90b6614a73ff56954f3f23f1529c538398f9fec448a15976",
+    "03976dbcb1461428635c7b8d6e4b68a8d8a5c3416380babc536abb561b44f3b6",
+    "225bb6c7c1965aefd7103a1352deecc808eeba98b85296f2caa3a55f0657b8e6"
   ],
   "daily": {
-    "2026-12-27": {
+    "2026-12-28": {
       "news": 2
     }
   },
-  "lastRun": "2026-12-27T10:40:07.800Z",
+  "lastRun": "2026-12-28T12:51:30.275Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "مطوّرون: GTA VI حجة قاطعة ضد الذكاء الاصطناعي",
+      "title": "طبيب طوارئ: نطلب من روكستار إزالة مهام العنف من مستشفيات GTA VI",
       "action": "add",
       "status": "accepted"
     },
     {
       "category": "news",
-      "title": "دليل الأسرار والمهام الخفية في GTA VI",
+      "title": "يوتيوبر يشغّل GTA VI على جهاز اختبار حمل",
       "action": "add",
+      "status": "held",
+      "reason": "Exact supporting evidence required"
+    },
+    {
+      "category": "news",
+      "title": "تأكيد رسمي: تسجيل علامة «سيكس إم» في بريطانيا وأمريكا",
+      "action": "update",
       "status": "accepted"
     }
   ]

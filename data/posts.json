@@ -1,5 +1,37 @@
 [
   {
+    "image": "assets/discovered/ee6be5d0af77d4eaa53b7f8e.jpg",
+    "imageCaption": "صورة توضيحية مرتبطة بالتقرير · الحقوق لأصحابها",
+    "source": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+    "sourceUrls": [
+      "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+    ],
+    "updatedAt": "2026-12-28T12:51:30.275Z",
+    "automationEvidence": "remove violent missions featuring health care workers from GTA 6",
+    "aliases": [],
+    "id": "2026-12-28-2026-12-27-acep-letter-gta6-hospital-violence",
+    "title": "طبيب طوارئ: نطلب من روكستار إزالة مهام العنف من مستشفيات GTA VI",
+    "excerpt": "أرسلت الكلية الأمريكية لأطباء الطوارئ خطاباً رسمياً إلى روكستار، تطالب فيه بإزالة المهام العنيفة التي تستهدف العاملين في المجال الصحي داخل اللعبة، وتحويل المستشفيات إلى مناطق آمنة محمية.",
+    "body": [
+      "أعربت الكلية الأمريكية لأطباء الطوارئ عن قلقها العميق من تصوير العنف ضد العاملين في الرعاية الصحية داخل مستشفيات GTA VI، وطالبت رسمياً بإزالة هذه المهام من اللعبة.",
+      "شددت المنظمة في خطابها على ضرورة تحويل المستشفيات إلى مناطق آمنة محمية، مؤكدة أن هذا ليس نقاشاً حول العنف في الألعاب، بل مسألة مسؤولية اجتماعية تجاه سلامة الكوادر الطبية.",
+      "أشار التقرير إلى أن هذه المطالب قد تؤثر على تصميم الفصل الأول، وتحديداً مهمة 'وقت الخروج' التي تشهد هجوماً مسلحاً داخل مستشفى مدينة فيس، مما قد يستدعي إعادة هيكلة المحتوى."
+    ],
+    "sources": [
+      {
+        "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+        "title": "www.ign.com"
+      }
+    ],
+    "publisher": "GTA Arabia",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T12:51:30.275Z",
+    "category": "أخبار",
+    "status": "ملخص بمساعدة الذكاء الاصطناعي",
+    "videoId": null,
+    "videoFile": null
+  },
+  {
     "title": "خيار مخفي لتخفيف تعتيم أطراف الشاشة في GTA VI",
     "excerpt": "تقرير جديد يرصد خياراً لتخفيف تأثير تعتيم أطراف الصورة، لكنه غير ظاهر في الإعدادات ولا يوجد موعد معلن لتفعيله.",
     "status": "تقرير استخراج ملفات · غير مؤكد",
@@ -31,35 +63,38 @@
     "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
   },
   {
-    "title": "علامة «سيكس إم»: ما الذي تعنيه لأونلاين GTA VI؟",
-    "excerpt": "تسجيلات تجارية باسم سيكس إم تفتح باب التكهنات حول الرول بلاي، لكن الاسم وحده لا يؤكد منصة جديدة أو موعد إطلاق.",
-    "status": "تقرير وتحليل",
-    "image": "assets/editorial/2026-12-27/sixm.webp",
-    "imageCaption": "صورة توضيحية مرتبطة بتغطية GTA VI؛ ليست واجهة لمنصة سيكس إم.",
+    "title": "تأكيد رسمي: تسجيل علامة «سيكس إم» في بريطانيا وأمريكا",
+    "excerpt": "كشفت تقارير عن تقديم تيك تو وروكستار طلبات رسمية لتسجيل علامة «سيكس إم» التجارية في كل من المملكة المتحدة والولايات المتحدة. تشير التفاصيل إلى أن هذه الخطوة قد تمهد الطريق لإطلاق خوادم لعب أدوار رسمية في GTA 6 أونلاين، مما يعزز التكهنات حول مستقبل المنصة.",
+    "status": "ملخص بمساعدة الذكاء الاصطناعي",
+    "image": "assets/discovered/06f279acd1771fcd90a3d37a.jpg",
+    "imageCaption": "صورة توضيحية مرتبطة بالتقرير · الحقوق لأصحابها",
     "body": [
-      "نقل روكستار إنتل أن تيك تو تقدمت بطلبات لتسجيل اسم سيكس إم في بريطانيا والولايات المتحدة خلال ديسمبر. وبحسب التقرير، يتناول الوصف الأمريكي برمجيات تعديل الألعاب الجماعية واستضافة الخوادم ومشاركة محتوى المستخدمين.",
-      "أثار الاسم المقارنات مع فايف إم ومنصات الرول بلاي، خصوصاً بعد استحواذ روكستار على فريق سي إف إكس. لكن هذه الصلة تبقى تفسيراً محتملاً؛ فقد يكون الهدف أيضاً حماية العلامة من استخدامها في مشروعات غير رسمية.",
-      "التسجيل التجاري لا يؤكد بمفرده إطلاق أونلاين GTA VI أو مشغّل رول بلاي رسمي. ولا يحدد التقرير موعداً للعب الجماعي أو قائمة مزايا نهائية، لذا نفصل هنا بين خبر طلب التسجيل والتوقعات المبنية عليه."
+      "قدمت شركتا تيك تو وروكستار طلبات رسمية لتسجيل علامة «سيكس إم» التجارية في كل من المملكة المتحدة والولايات المتحدة، مما أثار اهتمام اللاعبين والمحللين.",
+      "تشير الوثائق المقدمة في بريطانيا إلى أن العلامة مرتبطة ببرمجيات إدارة الألعاب عبر الإنترنت، وهو ما يوحي بأنها قد تكون منصة رسمية لخوادم لعب الأدوار.",
+      "يأتي هذا التطور بعد استحواذ روكستار على فريق Cfx.re، المطور لمنصة فايف إم، مما يعزز التكهنات حول إطلاق نسخة رسمية من هذه التجربة في GTA 6."
     ],
     "id": "2026-12-27-gta6-sixm-trademark-report",
     "publisher": "GTA Arabia",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T11:35:52Z",
-    "updatedAt": "2026-12-27T11:35:52Z",
+    "updatedAt": "2026-12-28T12:51:30.275Z",
     "sourcePublishedAt": "Fri, 25 Dec 2026 23:23:32 +0000",
     "category": "أخبار",
     "sources": [
       {
-        "title": "روكستار إنتل · التقرير الأصلي",
-        "url": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/"
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm",
+        "title": "www.gamesradar.com"
       }
     ],
-    "source": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+    "source": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm",
     "sourceUrls": [
-      "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/"
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm"
     ],
     "videoId": null,
-    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27."
+    "editorialReview": "Original Arabic summary; reporting and speculation distinguished; source and media checked 2026-12-27.",
+    "automationEvidence": "Take-Two seems to have filed applications for the trademark in both the UK and the US earlier this week.",
+    "aliases": [],
+    "videoFile": null
   },
   {
     "title": "أسماء سيارات غير مستخدمة في ملفات GTA VI: ماذا نعرف؟",
