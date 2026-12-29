@@ -1,26 +1,58 @@
 [
   {
-    "image": "assets/discovered/ee6be5d0af77d4eaa53b7f8e.jpg",
+    "image": "assets/discovered/4765d136db71dad65801fe4f.jpg",
     "imageCaption": "صورة توضيحية مرتبطة بالتقرير · الحقوق لأصحابها",
-    "source": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+    "source": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
     "sourceUrls": [
-      "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+      "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar"
     ],
-    "updatedAt": "2026-12-28T12:51:30.275Z",
-    "automationEvidence": "remove violent missions featuring health care workers from GTA 6",
+    "updatedAt": "2026-12-29T12:04:15.466Z",
+    "automationEvidence": "I took a selfie of myself in the motion capture outfit once. And you’re not allowed to do that.",
     "aliases": [],
-    "id": "2026-12-28-2026-12-27-acep-letter-gta6-hospital-violence",
-    "title": "طبيب طوارئ: نطلب من روكستار إزالة مهام العنف من مستشفيات GTA VI",
-    "excerpt": "أرسلت الكلية الأمريكية لأطباء الطوارئ خطاباً رسمياً إلى روكستار، تطالب فيه بإزالة المهام العنيفة التي تستهدف العاملين في المجال الصحي داخل اللعبة، وتحويل المستشفيات إلى مناطق آمنة محمية.",
+    "id": "2026-12-29-2026-12-29-bobby-moynihan-mocap-selfie-deletion",
+    "title": "بوبي موانيهان يكشف عن طلب روكستار حذف صورة سيلفي أثناء التقاط الحركة",
+    "excerpt": "أوضح ممثل شخصية كال هامبتون في لعبة GTA VI أنه التقط صورة سيلفي واحدة فقط خلال ست سنوات من العمل، وطلب منه الفريق حذفها فور نشرها.",
     "body": [
-      "أعربت الكلية الأمريكية لأطباء الطوارئ عن قلقها العميق من تصوير العنف ضد العاملين في الرعاية الصحية داخل مستشفيات GTA VI، وطالبت رسمياً بإزالة هذه المهام من اللعبة.",
-      "شددت المنظمة في خطابها على ضرورة تحويل المستشفيات إلى مناطق آمنة محمية، مؤكدة أن هذا ليس نقاشاً حول العنف في الألعاب، بل مسألة مسؤولية اجتماعية تجاه سلامة الكوادر الطبية.",
-      "أشار التقرير إلى أن هذه المطالب قد تؤثر على تصميم الفصل الأول، وتحديداً مهمة 'وقت الخروج' التي تشهد هجوماً مسلحاً داخل مستشفى مدينة فيس، مما قد يستدعي إعادة هيكلة المحتوى."
+      "كشف بوبي موانيهان، الممثل الذي أدّى دور كال هامبتون في لعبة GTA VI، عن حادثة غريبة حدثت له خلال فترة عمله الطويلة مع روكستار. وأوضح أنه التقط صورة سيلفي واحدة فقط وهو يرتدي بدلة التقاط الحركة، وهو ما يُعدّ مخالفة صارمة لسياسات السرية الصارمة التي تتبعها الاستوديو.",
+      "بعد إطلاق اللعبة بنجاح كبير، قرر موانيهان مشاركة الصورة مع المعجبين، لكن الأمر لم يستمر طويلاً. فقد تواصلت معه إدارة روكستار خلال خمس دقائق فقط من نشر الصورة، طالبةً منه حذفها فوراً، مما يعكس مدى تشدّد الشركة في حماية أسرار تطوير ألعابها.",
+      "يُعدّ هذا الموقف جزءاً من نمط عام من السرية التي تميز أعمال روكستار، حيث نادرًا ما يتم نشر وثائقيات أو تفاصيل عن الكواليس. وقد أكد موانيهان أن هذه الحادثة الوحيدة خلال ست سنوات من العمل تبرز حجم الإجراءات الأمنية المشددة التي تفرضها الشركة على فريق العمل."
     ],
     "sources": [
       {
-        "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+        "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
         "title": "www.ign.com"
+      }
+    ],
+    "publisher": "GTA Arabia",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T12:04:15.466Z",
+    "category": "أخبار",
+    "status": "ملخص بمساعدة الذكاء الاصطناعي",
+    "videoId": "yBZqjfqE2PY",
+    "videoFile": null
+  },
+  {
+    "image": "assets/discovered/96b558f9d3fa155a590b2477.webp",
+    "imageCaption": "صورة توضيحية مرتبطة بالتقرير · الحقوق لأصحابها",
+    "source": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence",
+    "sourceUrls": [
+      "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence"
+    ],
+    "updatedAt": "2026-12-29T12:04:15.466Z",
+    "automationEvidence": "91% of emergency physicians said they or a colleague had been threatened or attacked",
+    "aliases": [],
+    "id": "2026-12-28-2026-12-27-acep-letter-gta6-hospital-violence",
+    "title": "تفاصيل جديدة: إحصائيات صادمة تدعم رسالة أطباء الطوارئ لروكستار",
+    "excerpt": "كشفت رسالة الجمعية الأمريكية لأطباء الطوارئ عن إحصائيات مقلقة حول العنف في المستشفيات، مؤكدة أن 91% من الأطباء تعرضوا لهجمات، مما يبرز خطورة الوضع.",
+    "body": [
+      "أرسلت الجمعية الأمريكية لأطباء الطوارئ رسالة مفتوحة إلى سام هاوسر في الخامس عشر من ديسمبر، تطالب بإزالة مشاهد العنف ضد الكوادر الطبية من لعبة GTA VI.",
+      "استندت الرسالة إلى إحصائيات حديثة تشير إلى أن 91% من أطباء الطوارئ تعرضوا لتهديدات أو هجمات خلال العام الماضي، بينما أفاد 71% بزيادة حادة في معدلات العنف.",
+      "تطالب الجمعية بتحويل المستشفيات إلى مناطق محمية تمنع العنف تماماً، مع الإشارة إلى أن قطاع الرعاية الصحية يمثل 73% من إصابات العمل العنيفة في أمريكا."
+    ],
+    "sources": [
+      {
+        "url": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence",
+        "title": "rockstarintel.com"
       }
     ],
     "publisher": "GTA Arabia",

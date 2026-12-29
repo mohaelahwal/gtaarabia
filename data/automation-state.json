@@ -46,31 +46,26 @@
     "90e26f6df2bb0f3848e7d72d3703e8fb883a4ff88d2e6d730c978a5aff921808",
     "a36315a8825d04da90b6614a73ff56954f3f23f1529c538398f9fec448a15976",
     "03976dbcb1461428635c7b8d6e4b68a8d8a5c3416380babc536abb561b44f3b6",
-    "225bb6c7c1965aefd7103a1352deecc808eeba98b85296f2caa3a55f0657b8e6"
+    "225bb6c7c1965aefd7103a1352deecc808eeba98b85296f2caa3a55f0657b8e6",
+    "c7abfb014ae69d92d0d610ef1e02a2e0a8ce7106436d04fa1cd48a9bcaded463",
+    "34590287e94abec939b99b424e3a00c205a3dc00e786234287952d939c0471de"
   ],
   "daily": {
-    "2026-12-28": {
+    "2026-12-29": {
       "news": 2
     }
   },
-  "lastRun": "2026-12-28T12:51:30.275Z",
+  "lastRun": "2026-12-29T12:04:15.466Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "طبيب طوارئ: نطلب من روكستار إزالة مهام العنف من مستشفيات GTA VI",
+      "title": "بوبي موانيهان يكشف عن طلب روكستار حذف صورة سيلفي أثناء التقاط الحركة",
       "action": "add",
       "status": "accepted"
     },
     {
       "category": "news",
-      "title": "يوتيوبر يشغّل GTA VI على جهاز اختبار حمل",
-      "action": "add",
-      "status": "held",
-      "reason": "Exact supporting evidence required"
-    },
-    {
-      "category": "news",
-      "title": "تأكيد رسمي: تسجيل علامة «سيكس إم» في بريطانيا وأمريكا",
+      "title": "تفاصيل جديدة: إحصائيات صادمة تدعم رسالة أطباء الطوارئ لروكستار",
       "action": "update",
       "status": "accepted"
     }
