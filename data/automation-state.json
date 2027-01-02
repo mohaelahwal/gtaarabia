@@ -52,31 +52,33 @@
     "d9f6af924b6c0544fe48714f75703183fb818fb3d2c3e28d649e69462e029c8c",
     "97bea507ee280c9d05fb70725c07f046d1661184237b4207304251c947eb0201",
     "512095c43ee445b908d60901849a80b6081e601a6746e13dd6b586a5a4b4642a",
-    "7445e8b62fb1ef367c12899542854f08f5ecc306e1fdf1009193fe1a6e92e7c0"
+    "7445e8b62fb1ef367c12899542854f08f5ecc306e1fdf1009193fe1a6e92e7c0",
+    "7bca523d32ce57d7cb078036e4cfb7c040413e5b3af94f07e2ca4c89c7b2e461",
+    "2d463bd4903ced771b77526416fc2fa42eeba49bf7e5a88e9352e36d76aa6799"
   ],
   "daily": {
-    "2026-12-31": {
+    "2027-01-02": {
       "news": 2
     }
   },
-  "lastRun": "2026-12-31T11:58:19.437Z",
+  "lastRun": "2027-01-02T11:09:35.594Z",
   "lastChanges": [
     {
       "category": "news",
-      "title": "مايك بيثيل: GTA VI لعبة ذكية تفترض ذكاء اللاعبين",
-      "action": "add",
-      "status": "held",
-      "reason": "Relevant media not fully verified"
-    },
-    {
-      "category": "news",
-      "title": "يوتيوبر يزور كي لارجو الحقيقية ويلتقي شخصيات GTA VI",
+      "title": "بوش سكوير: GTA VI هي لعبة الجيل المعرّفة",
       "action": "add",
       "status": "accepted"
     },
     {
       "category": "news",
-      "title": "مطوّرون: GTA VI تمنح الألعاب الثقة لتكون غريبة دون تقييد",
+      "title": "مراجعة: بودكاست GTA VI الساخرة تعكس واقع 2020 بدقة مذهلة",
+      "action": "add",
+      "status": "held",
+      "reason": "Exact supporting evidence required"
+    },
+    {
+      "category": "news",
+      "title": "تقديرات محللين: GTA VI تجاوزت 65 مليون نسخة مباعة",
       "action": "add",
       "status": "accepted"
     }
